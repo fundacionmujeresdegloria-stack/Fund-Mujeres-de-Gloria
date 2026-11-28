@@ -1,0 +1,1777 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundación Mujeres de Gloria | Dignidad, Autonomía y Bienestar Integral</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: {
+                            50: '#FAF4F4',
+                            100: '#F4E6E7',
+                            200: '#E8C5C5',
+                        },
+                        terracotta: {
+                            50: '#FAF2F2',
+                            100: '#F2DCDC',
+                            400: '#D99E9F',
+                            500: '#C98A8B',
+                            600: '#B06E71',
+                            700: '#9E5E63',
+                        },
+                        sage: {
+                            50: '#F6EBEB',
+                            100: '#E8C5C5',
+                            300: '#C98A8B',
+                            500: '#9E5E63',
+                            700: '#2A2224',
+                            800: '#1B1718',
+                        },
+                        gold: {
+                            100: '#F9F0DA',
+                            400: '#E6C175',
+                            500: '#D4A349',
+                            600: '#B3822B',
+                        },
+                        charcoal: {
+                            700: '#5C5052',
+                            800: '#1B1718',
+                            900: '#121011',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-charcoal-900 text-[#F7EFEF] font-sans antialiased selection:bg-terracotta-500 selection:text-charcoal-900">
+
+    <!-- ==================== 1. NAVEGACIÓN SUPERIOR ==================== -->
+    <header id="navbar" class="fixed top-0 w-full z-40 transition-all duration-300 bg-charcoal-900/95 backdrop-blur-md border-b border-gold-500/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo Institucional Oficial -->
+                <a href="#inicio" class="flex items-center gap-3 group">
+                    <div class="w-14 h-14 rounded-full bg-cream-50 shadow-md shadow-black/40 border-2 border-gold-500/70 flex items-center justify-center overflow-hidden p-1 group-hover:scale-105 transition-transform">
+                        <img src="LOGO FUNDACION_2.jpg" 
+                             alt="Logo Fundación Mujeres de Gloria" 
+                             onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                             class="w-full h-full object-contain mix-blend-multiply">
+                        <!-- Respaldo Vectorial SVG de Alta Precisión -->
+                        <svg class="hidden w-full h-full" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Emblema Fundación Mujeres de Gloria">
+                            <circle cx="110" cy="110" r="102" stroke="#D4A349" stroke-width="2.5" stroke-dasharray="145 45 190 45" stroke-linecap="round"/>
+                            <path d="M98 135C86 125 82 108 88 94C93 83 103 77 109 67C112 73 116 79 122 83C126 85 128 88 126 91C124 93 125 95 127 97C128 99 126 101 125 102C127 105 128 109 124 111C119 113 112 113 109 118C106 123 106 130 109 136C104 137 100 136 98 135Z" fill="#D4A349" stroke="#121011" stroke-width="1.2"/>
+                            <path d="M106 66C92 64 78 73 72 87C82 81 94 78 104 79C93 83 80 91 71 104C83 96 95 93 104 94C90 100 76 112 73 129C81 116 93 109 102 109C87 118 79 135 86 151C93 163 111 168 128 161C148 153 160 131 156 108C153 126 141 143 122 148C106 153 91 144 92 128" fill="#D4A349" stroke="#121011" stroke-width="1.2"/>
+                            <path d="M108 62C102 52 94 46 86 46C86 55 93 63 105 64Z" fill="#D4A349" stroke="#121011" stroke-width="1.2"/>
+                            <path d="M112 61C110 50 112 41 118 37C123 44 122 54 115 62Z" fill="#D4A349" stroke="#121011" stroke-width="1.2"/>
+                            <path d="M117 64C123 56 132 52 140 55C136 63 127 68 117 67Z" fill="#D4A349" stroke="#121011" stroke-width="1.2"/>
+                            <path d="M119 69C128 66 138 69 143 76C135 80 125 78 118 72Z" fill="#D4A349" stroke="#121011" stroke-width="1.2"/>
+                            <polygon points="139,96 142,100 146,102 142,104 139,108 136,104 132,102 136,100" fill="#E6C175"/>
+                            <polygon points="138,113 140,116 143,118 140,120 138,123 136,120 133,118 136,116" fill="#E6C175"/>
+                            <polygon points="75,56 77,59 80,61 77,63 75,66 73,63 70,61 73,59" fill="#E6C175"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="font-serif text-xl sm:text-2xl font-bold tracking-tight text-cream-50 block leading-none">Mujeres de Gloria</span>
+                        <span class="text-[10px] uppercase tracking-[0.22em] text-gold-400 font-bold">Fundación · Colombia</span>
+                    </div>
+                </a>
+
+                <!-- Enlaces Desktop -->
+                <nav class="hidden lg:flex items-center space-x-6">
+                    <a href="#inicio" class="text-sm font-medium text-cream-50/85 hover:text-gold-400 transition-colors">Inicio</a>
+                    <a href="#inauguracion" class="text-sm font-medium text-cream-50/85 hover:text-gold-400 transition-colors">Inauguración</a>
+                    <a href="#objeto-social" class="text-sm font-medium text-cream-50/85 hover:text-gold-400 transition-colors">Objeto Social (Art. 5°)</a>
+                    <a href="#programas" class="text-sm font-medium text-cream-50/85 hover:text-gold-400 transition-colors">Líneas de Acción</a>
+                    <a href="#estatutos" class="text-sm font-medium text-cream-50/85 hover:text-gold-400 transition-colors">Facultades (Art. 6°)</a>
+                    <a href="#alianzas" class="text-sm font-medium text-cream-50/85 hover:text-gold-400 transition-colors">Cooperación y Contacto</a>
+                </nav>
+
+                <!-- Botón Donar + Menú Móvil -->
+                <div class="flex items-center gap-3">
+                    <button onclick="openDonateModal()" class="bg-gold-500 hover:bg-gold-400 text-charcoal-900 text-xs sm:text-sm font-bold px-5 py-2.5 rounded-full shadow-md shadow-black/30 hover:shadow-lg transition-all transform hover:-translate-y-0.5 flex items-center gap-2 cursor-pointer border border-gold-400/50">
+                        <i data-lucide="heart" class="w-4 h-4 fill-current text-terracotta-700"></i>
+                        <span>Donar</span>
+                    </button>
+                    
+                    <button id="mobile-menu-btn" aria-label="Abrir menú" class="lg:hidden p-2.5 rounded-xl text-cream-50 hover:bg-charcoal-800 transition-colors">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menú Móvil Desplegable -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-charcoal-800 border-b border-gold-500/25 px-4 pt-2 pb-6 space-y-2 shadow-xl">
+            <a href="#inicio" class="mobile-link block px-4 py-2.5 rounded-xl text-base font-medium text-cream-50 hover:bg-charcoal-900 hover:text-gold-400">Inicio</a>
+            <a href="#inauguracion" class="mobile-link block px-4 py-2.5 rounded-xl text-base font-medium text-cream-50 hover:bg-charcoal-900 hover:text-gold-400">Inauguración</a>
+            <a href="#objeto-social" class="mobile-link block px-4 py-2.5 rounded-xl text-base font-medium text-cream-50 hover:bg-charcoal-900 hover:text-gold-400">Objeto Social (Art. 5°)</a>
+            <a href="#programas" class="mobile-link block px-4 py-2.5 rounded-xl text-base font-medium text-cream-50 hover:bg-charcoal-900 hover:text-gold-400">Líneas de Acción</a>
+            <a href="#estatutos" class="mobile-link block px-4 py-2.5 rounded-xl text-base font-medium text-cream-50 hover:bg-charcoal-900 hover:text-gold-400">Actividades Estatutarias (Art. 6°)</a>
+            <a href="#alianzas" class="mobile-link block px-4 py-2.5 rounded-xl text-base font-medium text-cream-50 hover:bg-charcoal-900 hover:text-gold-400">Cooperación y Contacto</a>
+        </div>
+    </header>
+
+    <!-- ==================== 2. SECCIÓN HERO ==================== -->
+    <section id="inicio" class="pt-28 pb-16 md:pt-32 md:pb-24 overflow-hidden relative bg-charcoal-900">
+        <!-- Elementos decorativos sutiles en dorado y palo de rosa -->
+        <div class="absolute top-24 right-0 w-96 h-96 bg-terracotta-500/15 rounded-full blur-3xl -z-0 pointer-events-none"></div>
+        <div class="absolute bottom-10 left-0 w-80 h-80 bg-gold-500/10 rounded-full blur-3xl -z-0 pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+                <!-- Columna de Texto con Logo Oficial Protagonista -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <!-- Bloque de Identidad Oficial con Logo Circular Dorado -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-5 bg-charcoal-800/95 backdrop-blur-sm p-5 sm:p-6 rounded-3xl border border-gold-500/45 shadow-xl shadow-black/40 max-w-2xl mx-auto lg:mx-0">
+                        <div class="w-32 h-32 sm:w-36 sm:h-36 shrink-0 rounded-full bg-cream-50 p-2 shadow-lg border-2 border-gold-500 flex items-center justify-center">
+                            <img src="LOGO FUNDACION_2.jpg" 
+                                 alt="Logo Oficial Fundación Mujeres de Gloria - Poder que transforma vidas" 
+                                 onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                                 class="w-full h-full object-contain mix-blend-multiply">
+                            <!-- Recreación Vectorial SVG Completa del Logo Circular -->
+                            <svg class="hidden w-full h-full" viewBox="0 0 300 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fundación Mujeres de Gloria - Poder que transforma vidas">
+                                <defs>
+                                    <path id="topArcHero" d="M 48,145 A 102,102 0 0,1 252,145" />
+                                    <path id="bottomArcHero" d="M 42,165 A 110,110 0 0,0 258,165" />
+                                    <linearGradient id="goldGradHero" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#E6C175"/>
+                                        <stop offset="50%" stop-color="#D4A349"/>
+                                        <stop offset="100%" stop-color="#B3822B"/>
+                                    </linearGradient>
+                                </defs>
+                                <path d="M 42 108 A 115 115 0 0 0 42 182" stroke="#B3822B" stroke-width="1.8" stroke-linecap="round"/>
+                                <path d="M 258 108 A 115 115 0 0 1 258 182" stroke="#B3822B" stroke-width="1.8" stroke-linecap="round"/>
+                                <circle cx="255" cy="190" r="3" fill="url(#goldGradHero)" stroke="#121011" stroke-width="0.8"/>
+                                <text font-family="'Playfair Display', Georgia, serif" font-size="22" font-weight="600" letter-spacing="6" fill="url(#goldGradHero)" stroke="#121011" stroke-width="0.6">
+                                    <textPath href="#topArcHero" startOffset="50%" text-anchor="middle">FUNDACIÓN</textPath>
+                                </text>
+                                <g transform="translate(38, 35)">
+                                    <path d="M98 135C86 125 82 108 88 94C93 83 103 77 109 67C112 73 116 79 122 83C126 85 128 88 126 91C124 93 125 95 127 97C128 99 126 101 125 102C127 105 128 109 124 111C119 113 112 113 109 118C106 123 106 130 109 136C104 137 100 136 98 135Z" fill="url(#goldGradHero)" stroke="#121011" stroke-width="1.2"/>
+                                    <path d="M106 66C92 64 78 73 72 87C82 81 94 78 104 79C93 83 80 91 71 104C83 96 95 93 104 94C90 100 76 112 73 129C81 116 93 109 102 109C87 118 79 135 86 151C93 163 111 168 128 161C148 153 160 131 156 108C153 126 141 143 122 148C106 153 91 144 92 128" fill="url(#goldGradHero)" stroke="#121011" stroke-width="1.2"/>
+                                    <path d="M108 62C102 52 94 46 86 46C86 55 93 63 105 64Z" fill="url(#goldGradHero)" stroke="#121011" stroke-width="1.1"/>
+                                    <path d="M112 61C110 50 112 41 118 37C123 44 122 54 115 62Z" fill="url(#goldGradHero)" stroke="#121011" stroke-width="1.1"/>
+                                    <path d="M117 64C123 56 132 52 140 55C136 63 127 68 117 67Z" fill="url(#goldGradHero)" stroke="#121011" stroke-width="1.1"/>
+                                    <path d="M119 69C128 66 138 69 143 76C135 80 125 78 118 72Z" fill="url(#goldGradHero)" stroke="#121011" stroke-width="1.1"/>
+                                    <polygon points="139,96 142,100 146,102 142,104 139,108 136,104 132,102 136,100" fill="url(#goldGradHero)" stroke="#121011" stroke-width="0.6"/>
+                                    <polygon points="138,113 140,116 143,118 140,120 138,123 136,120 133,118 136,116" fill="url(#goldGradHero)" stroke="#121011" stroke-width="0.6"/>
+                                    <polygon points="75,56 77,59 80,61 77,63 75,66 73,63 70,61 73,59" fill="url(#goldGradHero)" stroke="#121011" stroke-width="0.6"/>
+                                    <polygon points="103,40 105,43 108,45 105,47 103,50 101,47 98,45 101,43" fill="url(#goldGradHero)" stroke="#121011" stroke-width="0.6"/>
+                                </g>
+                                <text font-family="'Playfair Display', Georgia, serif" font-style="italic" font-size="25" font-weight="700" fill="url(#goldGradHero)" stroke="#121011" stroke-width="0.6">
+                                    <textPath href="#bottomArcHero" startOffset="50%" text-anchor="middle">Mujeres de Gloria</textPath>
+                                </text>
+                                <path d="M 92 272 Q 150 284 208 272" stroke="#B3822B" stroke-width="1.8" stroke-linecap="round"/>
+                                <text x="150" y="305" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-style="italic" font-weight="700" font-size="18" fill="#121011" stroke="#D4A349" stroke-width="0.4">Poder que transforma vidas</text>
+                            </svg>
+                        </div>
+
+                        <div class="space-y-1.5 text-center sm:text-left">
+                            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cream-200/15 border border-cream-200/40 text-cream-200 text-[11px] font-bold uppercase tracking-widest">
+                                <span class="w-2 h-2 rounded-full bg-gold-400"></span>
+                                Entidad Sin Ánimo de Lucro
+                            </span>
+                            <p class="text-xs uppercase tracking-[0.24em] text-gold-400 font-bold pt-1">Fundación</p>
+                            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-cream-50 leading-none">
+                                Mujeres de Gloria
+                            </h2>
+                            <p class="font-serif italic text-base sm:text-lg font-semibold text-terracotta-400 pt-0.5">
+                                “Poder que transforma vidas”
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <h1 class="font-serif text-3xl sm:text-4xl lg:text-[2.95rem] font-bold text-cream-50 leading-[1.15]">
+                        Dignidad, autonomía y <span class="italic text-terracotta-400 font-normal">bienestar integral</span> para cada mujer y su familia.
+                    </h1>
+                    
+                    <p class="text-base sm:text-lg text-cream-50/85 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        Contribuimos al mejoramiento de la calidad de vida de las mujeres—especialmente mujeres cabeza de hogar, en situación de vulnerabilidad o víctimas de violencias—impulsando su empoderamiento y el de sus entornos comunitarios sin discriminación alguna.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row flex-wrap items-center justify-center lg:justify-start gap-3.5 pt-1">
+                        <a href="#programas" class="w-full sm:w-auto px-6 py-3.5 rounded-full bg-cream-200 hover:bg-terracotta-400 text-charcoal-900 font-bold text-sm transition-all shadow-md hover:shadow-xl flex items-center justify-center gap-2">
+                            <span>Explorar Líneas y Estatutos</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                        <button onclick="openDonateModal()" class="w-full sm:w-auto px-6 py-3.5 rounded-full bg-gold-500 hover:bg-gold-400 text-charcoal-900 font-bold text-sm transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer">
+                            <i data-lucide="hand-heart" class="w-4 h-4"></i>
+                            <span>Hacer una Donación</span>
+                        </button>
+                        <a href="#objeto-social" class="w-full sm:w-auto px-6 py-3.5 rounded-full bg-charcoal-800 hover:bg-charcoal-800/80 text-cream-50 border border-gold-500/40 font-semibold text-sm transition-all flex items-center justify-center gap-2">
+                            <i data-lucide="scale" class="w-4 h-4 text-gold-400"></i>
+                            <span>Marco Estatutario</span>
+                        </a>
+                    </div>
+
+                    <!-- Sellos Institucionales -->
+                    <div class="pt-4 grid grid-cols-3 gap-4 max-w-lg mx-auto lg:mx-0 border-t border-gold-500/25">
+                        <div>
+                            <p class="font-serif text-xl sm:text-2xl font-bold text-gold-400">12 Áreas</p>
+                            <p class="text-xs text-cream-50/75">Empoderamiento Integral</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-xl sm:text-2xl font-bold text-terracotta-400">Art. 5° y 6°</p>
+                            <p class="text-xs text-cream-50/75">Respaldo Estatutario</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-xl sm:text-2xl font-bold text-cream-200">100%</p>
+                            <p class="text-xs text-cream-50/75">Inclusión y Transparencia</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Visual Editorial -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative mx-auto max-w-md lg:max-w-none">
+                        <div class="rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-gold-500/60 bg-charcoal-800 aspect-[4/4.7]">
+                            <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=900&q=80" 
+                                 onerror="this.src='https://placehold.co/800x940/1B1718/E6C175?text=Fundacion+Mujeres+de+Gloria'"
+                                 alt="Mujeres líderes y emprendedoras en Colombia" 
+                                 class="w-full h-full object-cover">
+                        </div>
+
+                        <!-- Tarjeta Flotante Superior -->
+                        <div class="hidden sm:flex items-center gap-3.5 bg-cream-50 text-charcoal-900 p-4 rounded-2xl shadow-xl border-2 border-gold-500/60 absolute -left-8 top-8 max-w-[260px]">
+                            <div class="w-11 h-11 rounded-xl bg-cream-200 text-terracotta-700 flex items-center justify-center shrink-0">
+                                <i data-lucide="shield-check" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="text-[11px] uppercase tracking-wider text-gold-600 font-bold">Enfoque Prioritario</p>
+                                <p class="font-serif text-base font-bold text-charcoal-900">Mujeres Cabeza de Hogar</p>
+                                <p class="text-[11px] text-terracotta-700 font-medium">Familias y entornos comunitarios</p>
+                            </div>
+                        </div>
+
+                        <!-- Tarjeta Flotante Inferior -->
+                        <div class="bg-charcoal-800 text-cream-50 p-5 rounded-2xl shadow-xl absolute -bottom-6 right-2 sm:-right-4 max-w-[280px] border border-terracotta-400/50">
+                            <div class="flex items-center gap-2 mb-1.5">
+                                <i data-lucide="sparkles" class="w-4 h-4 text-gold-400"></i>
+                                <span class="text-[11px] uppercase tracking-wider text-gold-400 font-bold">Desarrollo Humano Sostenible</span>
+                            </div>
+                            <p class="font-serif text-sm italic leading-snug text-cream-200">
+                                "Promovemos la igualdad de oportunidades, la prevención de violencias y la generación de ingresos con dignidad."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 2B. SECCIÓN INAUGURACIÓN ==================== -->
+    <section id="inauguracion" class="py-20 md:py-24 bg-cream-50 text-charcoal-900 border-y-2 border-gold-500/50 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- Cabecera de Inauguración -->
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+                <div class="max-w-3xl space-y-3">
+                    <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-charcoal-900 text-gold-400 border border-gold-500/50 text-xs font-bold uppercase tracking-[0.18em]">
+                        <i data-lucide="sparkles" class="w-3.5 h-3.5 text-terracotta-400"></i>
+                        Memoria Fotográfica · 16 de Octubre de 2026
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-charcoal-900 leading-tight">
+                        Inauguración de <span class="italic text-terracotta-700 font-normal">Mujeres de Gloria</span>
+                    </h2>
+                    <p class="text-charcoal-700 text-sm sm:text-base leading-relaxed">
+                        Celebramos el inicio oficial de nuestra labor comunitaria con corte de cinta, acompañamiento de vecinos y aliados, muestra de emprendimientos, artesanías y camisetas institucionales en dorado, negro y palo de rosa.
+                    </p>
+                </div>
+
+                <!-- Filtros de la Galería Inaugural -->
+                <div class="flex flex-wrap gap-2" id="inauguration-filters" role="tablist" aria-label="Filtrar fotografías de inauguración">
+                    <button type="button" onclick="setInaugurationFilter('todas')" data-in-filter="todas" class="in-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-charcoal-900 text-gold-400 border border-gold-500 transition-all cursor-pointer">
+                        Todas (13)
+                    </button>
+                    <button type="button" onclick="setInaugurationFilter('corte-cinta')" data-in-filter="corte-cinta" class="in-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-charcoal-900 hover:bg-cream-200 border border-terracotta-400/50 transition-all cursor-pointer">
+                        Corte de Cinta
+                    </button>
+                    <button type="button" onclick="setInaugurationFilter('muestra-decoracion')" data-in-filter="muestra-decoracion" class="in-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-charcoal-900 hover:bg-cream-200 border border-terracotta-400/50 transition-all cursor-pointer">
+                        Muestra y Decoración
+                    </button>
+                    <button type="button" onclick="setInaugurationFilter('comunidad-equipo')" data-in-filter="comunidad-equipo" class="in-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-charcoal-900 hover:bg-cream-200 border border-terracotta-400/50 transition-all cursor-pointer">
+                        Comunidad y Equipo
+                    </button>
+                </div>
+            </div>
+
+            <!-- Grid de las 10 Fotografías de Inauguración -->
+            <div id="inauguration-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
+                <!-- Renderizado dinámico mediante JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. OBJETO SOCIAL Y 12 DIMENSIONES (ARTÍCULO 5°) ==================== -->
+    <section id="objeto-social" class="py-20 md:py-24 bg-charcoal-800 border-y border-gold-500/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Encabezado Sección -->
+            <div class="max-w-3xl mx-auto text-center mb-14 space-y-3">
+                <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.2em] text-gold-400">
+                    <i data-lucide="scroll-text" class="w-4 h-4"></i> Marco Estatutario · Artículo 5°
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-cream-50">
+                    Objeto Social General
+                </h2>
+                <p class="text-cream-50/80 text-sm sm:text-base">
+                    Nuestro propósito fundacional guía cada proyecto, alianza y acción comunitaria en el territorio.
+                </p>
+            </div>
+
+            <!-- Tarjeta Editorial Destacada del Artículo 5° (Palo de Rosa Claro + Negro + Dorado) -->
+            <div class="bg-cream-50 text-charcoal-900 rounded-[2rem] p-8 sm:p-12 shadow-2xl border-2 border-gold-500/60 relative overflow-hidden mb-16">
+                <div class="absolute top-0 left-0 w-2 h-full bg-gradient-to-b from-terracotta-600 via-gold-500 to-charcoal-900"></div>
+                <div class="flex flex-col lg:flex-row gap-8 items-start">
+                    <div class="lg:w-1/3 space-y-4">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cream-200 text-terracotta-700 border border-terracotta-400/50 text-xs font-bold">
+                            ARTÍCULO 5° ESTATUTARIO
+                        </div>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal-900 leading-snug">
+                            Mejoramiento de la calidad de vida, dignidad y bienestar integral
+                        </h3>
+                        <div class="p-4 rounded-2xl bg-cream-100 border border-terracotta-400/40 space-y-2">
+                            <p class="text-xs font-bold uppercase tracking-wider text-terracotta-700 flex items-center gap-1.5">
+                                <i data-lucide="users" class="w-4 h-4"></i> Población Prioritaria
+                            </p>
+                            <p class="text-xs text-charcoal-700 leading-relaxed">
+                                Mujeres cabeza de hogar, mujeres en situación de vulnerabilidad, víctimas de violencias, pobreza, discriminación o exclusión social y laboral, así como sus familias y entornos comunitarios.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="lg:w-2/3 space-y-5 text-charcoal-900">
+                        <p class="text-base sm:text-lg leading-relaxed font-serif text-charcoal-900">
+                            “La Fundación tiene por objeto contribuir al mejoramiento de la calidad de vida, dignidad, autonomía y bienestar integral de las mujeres, especialmente mujeres cabeza de hogar, mujeres en situación de vulnerabilidad, víctimas de violencias, pobreza, discriminación o exclusión social y laboral, así como de sus familias y entornos comunitarios.”
+                        </p>
+                        <p class="text-sm sm:text-base text-charcoal-700 leading-relaxed">
+                            Promoverá el empoderamiento <strong>social, económico, cultural, jurídico, educativo, espiritual, tecnológico, gastronómico, salud, deportivo, artístico y ciudadano</strong>, la igualdad de oportunidades, la prevención de las violencias basadas en género, el emprendimiento, la generación de ingresos, la inclusión y el desarrollo humano sostenible, a través de la construcción, formulación e implementación de proyectos.
+                        </p>
+                        
+                        <!-- Principio de Igualdad y No Discriminación -->
+                        <div class="pt-4 border-t border-cream-200 flex flex-col sm:flex-row sm:items-center gap-3">
+                            <span class="inline-flex items-center gap-1.5 text-xs font-bold text-gold-600 uppercase tracking-wider shrink-0">
+                                <i data-lucide="shield" class="w-4 h-4"></i> Principio de No Discriminación:
+                            </span>
+                            <p class="text-xs text-charcoal-700">
+                                Actuamos sin discriminación alguna por <strong>edad, origen, condición económica o social, discapacidad, creencias o filiación política</strong>.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cuadrícula de las 12 Dimensiones de Empoderamiento Integral -->
+            <div class="space-y-8">
+                <div class="text-center max-w-2xl mx-auto">
+                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-cream-50">
+                        12 Dimensiones de Empoderamiento Integral
+                    </h3>
+                    <p class="text-sm text-cream-200/80 mt-2">
+                        Abordamos el desarrollo humano desde todas las facetas que fortalecen la autonomía de la mujer y su entorno.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-5">
+                    <!-- 1. Social -->
+                    <div class="bg-cream-50 text-charcoal-900 hover:bg-cream-100 p-5 rounded-2xl border border-gold-500/40 hover:border-terracotta-600 transition-all shadow-md group">
+                        <div class="w-10 h-10 rounded-xl bg-cream-200 text-terracotta-700 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+                            <i data-lucide="users" class="w-5 h-5"></i>
+                        </div>
+                        <h4 class="font-serif font-bold text-charcoal-900 text-base">1. Social</h4>
+                        <p class="text-xs text-charcoal-700 mt-1">Tejido comunitario, redes de apoyo y cohesión familiar.</p>
+                    </div>
+
+                    <!-- 2. Económico -->
+                    <div class="bg-cream-50 text-charcoal-900 hover:bg-cream-100 p-5 rounded-2xl border border-gold-500/40 hover:border-gold-600 transition-all shadow-md group">
+                        <div class="w-10 h-10 rounded-xl bg-gold-100 text-gold-600 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+                            <i data-lucide="coins" class="w-5 h-5"></i>
+                        </div>
+                        <h4 class="font-serif font-bold text-charcoal-900 text-base">2. Económico</h4>
+                        <p class="text-xs text-charcoal-700 mt-1">Emprendimiento, generación de ingresos y economía solidaria.</p>
+                    </div>
+
+                    <!-- 3. Cultural -->
+                    <div class="bg-cream-50 text-charcoal-900 hover:bg-cream-100 p-5 rounded-2xl border border-gold-500/40 hover:border-terracotta-600 transition-all shadow-md group">
+                        <div class="w-10 h-10 rounded-xl bg-cream-200 text-terracotta-700 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+                            <i data-lucide="landmark" class="w-5 h-5"></i>
+                        </div>
+                        <h4 class="font-serif font-bold text-charcoal-900 text-base">3. Cultural</h4>
+                        <p class="text-xs text-charcoal-700 mt-1">Identidad, saberes ancestrales y transformación de imaginarios.</p>
+                    </div>
+
+                    <!-- 4. Jurídico -->
+                    <div class="bg-cream-50 text-charcoal-900 hover:bg-cream-100 p-5 rounded-2xl border border-gold-500/40 hover:border-gold-600 transition-all shadow-md group">
+                        <div class="w-10 h-10 rounded-xl bg-gold-100 text-gold-600 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+                            <i data-lucide="scale" class="w-5 h-5"></i>
+                        </div>
+                        <h4 class="font-serif font-bold text-charcoal-900 text-base">4. Jurídico</h4>
+                        <p class="text-xs text-charcoal-700 mt-1">Defensa de derechos humanos, orientación legal y rutas de atención.</p>
+                    </div>
+
+                    <!-- 5. Educativo -->
+                    <div class="bg-cream-50 text-charcoal-900 hover:bg-cream-100 p-5 rounded-2xl border border-gold-500/40 hover:border-terracotta-600 transition-all shadow-md group">
+                        <div class="w-10 h-10 rounded-xl bg-cream-200 text-terracotta-700 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+                            <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+                        </div>
+                        <h4 class="font-serif font-bold text-charcoal-900 text-base">5. Educativo</h4>
+                        <p class="text-xs text-charcoal-700 mt-1">Cursos, diplomados, becas y formación técnica para el trabajo.</p>
+                    </div>
+
+                    <!-- 6. Espiritual -->
+                    <div class="bg-cream-50 text-charcoal-900 hover:bg-cream-100 p-5 rounded-2xl border border-gold-500/40 hover:border-gold-600 transition-all shadow-md group">
+                        <div class="w-10 h-10 rounded-xl bg-gold-100 text-gold-600 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+                            <i data-lucide="sun" class="w-5 h-5"></i>
+                        </div>
+                        <h4 class="font-serif font-bold text-charcoal-900 text-base">6. Espiritual</h4>
+                        <p class="text-xs text-charcoal-700 mt-1">Fortalecimiento interior, propósito de vida, esperanza y resiliencia.</p>
+                    </div>
+
+                    <!-- 7. Tecnológico -->
+                    <div class="bg-cream-50 text-charcoal-900 hover:bg-cream-100 p-5 rounded-2xl border border-gold-500/40 hover:border-terracotta-600 transition-all shadow-md group">
+                        <div class="w-10 h-10 rounded-xl bg-cream-200 text-terracotta-700 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+                            <i data-lucide="laptop" class="w-5 h-5"></i>
+                        </div>
+                        <h4 class="font-serif font-bold text-charcoal-900 text-base">7. Tecnológico</h4>
+                        <p class="text-xs text-charcoal-700 mt-1">Habilidades digitales, comercio electrónico y plataformas.</p>
+                    </div>
+
+                    <!-- 8. Gastronómico -->
+                    <div class="bg-cream-50 text-charcoal-900 hover:bg-cream-100 p-5 rounded-2xl border border-gold-500/40 hover:border-gold-600 transition-all shadow-md group">
+                        <div class="w-10 h-10 rounded-xl bg-gold-100 text-gold-600 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+                            <i data-lucide="utensils" class="w-5 h-5"></i>
+                        </div>
+                        <h4 class="font-serif font-bold text-charcoal-900 text-base">8. Gastronómico</h4>
+                        <p class="text-xs text-charcoal-700 mt-1">Seguridad alimentaria, nutrición y emprendimientos culinarios.</p>
+                    </div>
+
+                    <!-- 9. Salud -->
+                    <div class="bg-cream-50 text-charcoal-900 hover:bg-cream-100 p-5 rounded-2xl border border-gold-500/40 hover:border-terracotta-600 transition-all shadow-md group">
+                        <div class="w-10 h-10 rounded-xl bg-cream-200 text-terracotta-700 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+                            <i data-lucide="heart-pulse" class="w-5 h-5"></i>
+                        </div>
+                        <h4 class="font-serif font-bold text-charcoal-900 text-base">9. Salud</h4>
+                        <p class="text-xs text-charcoal-700 mt-1">Promoción y prevención de la enfermedad y bienestar psicosocial.</p>
+                    </div>
+
+                    <!-- 10. Deportivo -->
+                    <div class="bg-cream-50 text-charcoal-900 hover:bg-cream-100 p-5 rounded-2xl border border-gold-500/40 hover:border-gold-600 transition-all shadow-md group">
+                        <div class="w-10 h-10 rounded-xl bg-gold-100 text-gold-600 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+                            <i data-lucide="trophy" class="w-5 h-5"></i>
+                        </div>
+                        <h4 class="font-serif font-bold text-charcoal-900 text-base">10. Deportivo</h4>
+                        <p class="text-xs text-charcoal-700 mt-1">Actividad física, recreación saludable e integración comunitaria.</p>
+                    </div>
+
+                    <!-- 11. Artístico -->
+                    <div class="bg-cream-50 text-charcoal-900 hover:bg-cream-100 p-5 rounded-2xl border border-gold-500/40 hover:border-terracotta-600 transition-all shadow-md group">
+                        <div class="w-10 h-10 rounded-xl bg-cream-200 text-terracotta-700 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+                            <i data-lucide="palette" class="w-5 h-5"></i>
+                        </div>
+                        <h4 class="font-serif font-bold text-charcoal-900 text-base">11. Artístico</h4>
+                        <p class="text-xs text-charcoal-700 mt-1">Expresión creativa, confección, artesanías y manualidades.</p>
+                    </div>
+
+                    <!-- 12. Ciudadano -->
+                    <div class="bg-cream-50 text-charcoal-900 hover:bg-cream-100 p-5 rounded-2xl border border-gold-500/40 hover:border-gold-600 transition-all shadow-md group">
+                        <div class="w-10 h-10 rounded-xl bg-gold-100 text-gold-600 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+                            <i data-lucide="megaphone" class="w-5 h-5"></i>
+                        </div>
+                        <h4 class="font-serif font-bold text-charcoal-900 text-base">12. Ciudadano</h4>
+                        <p class="text-xs text-charcoal-700 mt-1">Liderazgo cívico, participación democrática e incidencia social.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. PROGRAMAS Y LÍNEAS DE ACCIÓN (ARTÍCULO 6°) ==================== -->
+    <section id="programas" class="py-20 md:py-28 bg-charcoal-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
+                <div class="max-w-2xl space-y-3">
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta-400">Ejecución del Objeto Social</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-cream-50">
+                        Nuestras 6 Líneas de Acción
+                    </h2>
+                </div>
+                <p class="text-cream-50/80 text-sm sm:text-base max-w-md">
+                    Operativizamos nuestras facultades estatutarias (Artículo 6°) a través de programas integrales. Haz clic en cada línea para ver su alcance y vincularte.
+                </p>
+            </div>
+
+            <!-- Grid de 6 Áreas Programáticas -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Línea 1: Orientación Integral y Protección -->
+                <article class="bg-cream-50 text-charcoal-900 rounded-3xl overflow-hidden border-2 border-gold-500/40 shadow-lg hover:shadow-2xl transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="h-48 overflow-hidden relative bg-charcoal-800">
+                            <img src="https://images.unsplash.com/photo-1573497620053-ea5300f94f21?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/800x450/1B1718/E8C5C5?text=Orientacion+y+Proteccion'"
+                                 alt="Orientación Integral y Protección" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3.5 left-3.5 bg-charcoal-900/90 backdrop-blur-sm text-gold-400 border border-gold-500/40 text-[11px] font-bold px-3 py-1 rounded-full">
+                                Art. 6.4 y 6.5
+                            </span>
+                        </div>
+                        <div class="p-6 pb-3">
+                            <h3 class="font-serif text-xl font-bold text-charcoal-900 mb-2">1. Orientación Integral y Protección</h3>
+                            <p class="text-charcoal-700 text-sm leading-relaxed">
+                                Acompañamiento espiritual, jurídico, psicosocial y psicológico; prevención, atención y remisión para mujeres y familias víctimas de violencia, trata, desplazamiento o exclusión.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-3 flex items-center justify-between border-t border-cream-200">
+                        <span class="text-xs font-semibold text-terracotta-700">Atención con profesionales habilitados</span>
+                        <button onclick="openProgramModal('proteccion')" class="px-4 py-2 rounded-full bg-charcoal-900 hover:bg-gold-500 text-gold-400 hover:text-charcoal-900 text-xs font-bold transition-colors flex items-center gap-1 cursor-pointer">
+                            <span>Ver detalle</span>
+                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Línea 2: Formación para el Trabajo y Educación -->
+                <article class="bg-cream-50 text-charcoal-900 rounded-3xl overflow-hidden border-2 border-gold-500/40 shadow-lg hover:shadow-2xl transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="h-48 overflow-hidden relative bg-charcoal-800">
+                            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/800x450/1B1718/D4A349?text=Formacion+y+Educacion'"
+                                 alt="Formación para el Trabajo y Educación" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3.5 left-3.5 bg-charcoal-900/90 backdrop-blur-sm text-cream-200 border border-terracotta-400/40 text-[11px] font-bold px-3 py-1 rounded-full">
+                                Art. 6.2 y 6.14
+                            </span>
+                        </div>
+                        <div class="p-6 pb-3">
+                            <h3 class="font-serif text-xl font-bold text-charcoal-900 mb-2">2. Formación para el Trabajo y Educación</h3>
+                            <p class="text-charcoal-700 text-sm leading-relaxed">
+                                Cursos, diplomados, talleres, seminarios, foros, habilidades digitales, liderazgo, derechos humanos, ciudadanía y centros de formación comunitaria.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-3 flex items-center justify-between border-t border-cream-200">
+                        <span class="text-xs font-semibold text-terracotta-700">Escuelas y diplomados</span>
+                        <button onclick="openProgramModal('formacion')" class="px-4 py-2 rounded-full bg-charcoal-900 hover:bg-gold-500 text-gold-400 hover:text-charcoal-900 text-xs font-bold transition-colors flex items-center gap-1 cursor-pointer">
+                            <span>Ver detalle</span>
+                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Línea 3: Emprendimiento, Empleabilidad y Economía Solidaria -->
+                <article class="bg-cream-50 text-charcoal-900 rounded-3xl overflow-hidden border-2 border-gold-500/40 shadow-lg hover:shadow-2xl transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="h-48 overflow-hidden relative bg-charcoal-800">
+                            <img src="https://images.unsplash.com/photo-1556740758-90de374c12ad?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/800x450/1B1718/E8C5C5?text=Emprendimiento+y+Economia+Solidaria'"
+                                 alt="Emprendimiento y Economía Solidaria" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3.5 left-3.5 bg-charcoal-900/90 backdrop-blur-sm text-gold-400 border border-gold-500/40 text-[11px] font-bold px-3 py-1 rounded-full">
+                                Art. 6.3, 6.8 y 6.12
+                            </span>
+                        </div>
+                        <div class="p-6 pb-3">
+                            <h3 class="font-serif text-xl font-bold text-charcoal-900 mb-2">3. Emprendimiento y Economía Solidaria</h3>
+                            <p class="text-charcoal-700 text-sm leading-relaxed">
+                                Unidades productivas, redes de comercialización, asociaciones, cooperativas, orientación ocupacional, prácticas e inclusión financiera responsable.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-3 flex items-center justify-between border-t border-cream-200">
+                        <span class="text-xs font-semibold text-terracotta-700">Generación de ingresos</span>
+                        <button onclick="openProgramModal('emprendimiento')" class="px-4 py-2 rounded-full bg-charcoal-900 hover:bg-gold-500 text-gold-400 hover:text-charcoal-900 text-xs font-bold transition-colors flex items-center gap-1 cursor-pointer">
+                            <span>Ver detalle</span>
+                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Línea 4: Salud, Seguridad Alimentaria, Arte y Deporte -->
+                <article class="bg-cream-50 text-charcoal-900 rounded-3xl overflow-hidden border-2 border-gold-500/40 shadow-lg hover:shadow-2xl transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="h-48 overflow-hidden relative bg-charcoal-800">
+                            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/800x450/1B1718/D4A349?text=Salud+Nutricion+Arte+y+Deporte'"
+                                 alt="Salud, Seguridad Alimentaria, Arte y Deporte" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3.5 left-3.5 bg-charcoal-900/90 backdrop-blur-sm text-cream-200 border border-terracotta-400/40 text-[11px] font-bold px-3 py-1 rounded-full">
+                                Art. 6.7
+                            </span>
+                        </div>
+                        <div class="p-6 pb-3">
+                            <h3 class="font-serif text-xl font-bold text-charcoal-900 mb-2">4. Salud, Seguridad Alimentaria, Arte y Deporte</h3>
+                            <p class="text-charcoal-700 text-sm leading-relaxed">
+                                Proyectos de nutrición, seguridad alimentaria, prevención en salud, gastronomía, confección, artesanías, manualidades, deporte y cuidado ambiental.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-3 flex items-center justify-between border-t border-cream-200">
+                        <span class="text-xs font-semibold text-terracotta-700">Bienestar integral</span>
+                        <button onclick="openProgramModal('bienestar')" class="px-4 py-2 rounded-full bg-charcoal-900 hover:bg-gold-500 text-gold-400 hover:text-charcoal-900 text-xs font-bold transition-colors flex items-center gap-1 cursor-pointer">
+                            <span>Ver detalle</span>
+                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Línea 5: Gestión Humanitaria, Becas y Apoyos -->
+                <article class="bg-cream-50 text-charcoal-900 rounded-3xl overflow-hidden border-2 border-gold-500/40 shadow-lg hover:shadow-2xl transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="h-48 overflow-hidden relative bg-charcoal-800">
+                            <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/800x450/1B1718/E8C5C5?text=Gestion+Humanitaria+y+Becas'"
+                                 alt="Gestión Humanitaria, Becas y Apoyos" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3.5 left-3.5 bg-charcoal-900/90 backdrop-blur-sm text-gold-400 border border-gold-500/40 text-[11px] font-bold px-3 py-1 rounded-full">
+                                Art. 6.6
+                            </span>
+                        </div>
+                        <div class="p-6 pb-3">
+                            <h3 class="font-serif text-xl font-bold text-charcoal-900 mb-2">5. Gestión Humanitaria, Becas y Apoyos</h3>
+                            <p class="text-charcoal-700 text-sm leading-relaxed">
+                                Consecución y entrega transparente de becas, subsidios, ayudas humanitarias, alimentos, vestuario, herramientas, equipos, insumos y transporte.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-3 flex items-center justify-between border-t border-cream-200">
+                        <span class="text-xs font-semibold text-terracotta-700">Reglas transparentes</span>
+                        <button onclick="openProgramModal('humanitaria')" class="px-4 py-2 rounded-full bg-charcoal-900 hover:bg-gold-500 text-gold-400 hover:text-charcoal-900 text-xs font-bold transition-colors flex items-center gap-1 cursor-pointer">
+                            <span>Ver detalle</span>
+                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Línea 6: Proyectos, Investigación y Cooperación Institucional -->
+                <article class="bg-cream-50 text-charcoal-900 rounded-3xl overflow-hidden border-2 border-gold-500/40 shadow-lg hover:shadow-2xl transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="h-48 overflow-hidden relative bg-charcoal-800">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/800x450/1B1718/D4A349?text=Cooperacion+e+Investigacion'"
+                                 alt="Proyectos, Investigación y Cooperación Institucional" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3.5 left-3.5 bg-charcoal-900/90 backdrop-blur-sm text-cream-200 border border-terracotta-400/40 text-[11px] font-bold px-3 py-1 rounded-full">
+                                Art. 6.1, 6.9, 6.10, 6.15 y 6.24
+                            </span>
+                        </div>
+                        <div class="p-6 pb-3">
+                            <h3 class="font-serif text-xl font-bold text-charcoal-900 mb-2">6. Proyectos, Investigación y Cooperación</h3>
+                            <p class="text-charcoal-700 text-sm leading-relaxed">
+                                Licitaciones, convenios públicos y privados, cooperación nacional e internacional, diagnósticos, caracterizaciones, metodologías y redes de alianza.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-3 flex items-center justify-between border-t border-cream-200">
+                        <span class="text-xs font-semibold text-terracotta-700">Alianzas estratégicas</span>
+                        <button onclick="openProgramModal('cooperacion')" class="px-4 py-2 rounded-full bg-charcoal-900 hover:bg-gold-500 text-gold-400 hover:text-charcoal-900 text-xs font-bold transition-colors flex items-center gap-1 cursor-pointer">
+                            <span>Ver detalle</span>
+                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. EXPLORADOR INTERACTIVO DE ESTATUTOS (ARTÍCULO 6°) ==================== -->
+    <section id="estatutos" class="py-20 bg-charcoal-800 text-cream-50 relative overflow-hidden border-t border-gold-500/25">
+        <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#E8C5C5 1px, transparent 1px); background-size: 24px 24px;"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- Encabezado -->
+            <div class="max-w-3xl mx-auto text-center mb-12 space-y-3">
+                <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.2em] text-gold-400">
+                    <i data-lucide="book-open-check" class="w-4 h-4"></i> Artículo 6° Estatutario
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-cream-50">
+                    Actividades y Facultades Estatutarias
+                </h2>
+                <p class="text-cream-200/85 text-sm sm:text-base leading-relaxed">
+                    Para cumplir con su objeto, la Fundación podrá realizar directamente, mediante terceros o en alianza con entidades públicas o privadas, nacionales o extranjeras, las siguientes 25 facultades, cumpliendo siempre las licencias, habilitaciones y requisitos exigidos por la ley colombiana.
+                </p>
+            </div>
+
+            <!-- Barra de Búsqueda y Filtros por Categoría -->
+            <div class="bg-charcoal-900/90 backdrop-blur-md border border-gold-500/35 rounded-3xl p-5 sm:p-6 mb-8 space-y-5 shadow-xl">
+                <div class="flex flex-col md:flex-row gap-4 justify-between items-center">
+                    <!-- Buscador -->
+                    <div class="relative w-full md:w-96">
+                        <i data-lucide="search" class="w-4 h-4 text-terracotta-400 absolute left-4 top-1/2 -translate-y-1/2"></i>
+                        <input type="text" id="statute-search" oninput="filterStatutes()" placeholder="Buscar numeral o palabra clave (ej. becas, DIAN, licitaciones)..." class="w-full pl-11 pr-4 py-2.5 rounded-full bg-charcoal-800 border border-gold-500/30 text-sm text-cream-50 placeholder-cream-50/45 focus:outline-none focus:border-gold-400">
+                    </div>
+
+                    <!-- Contador resultados -->
+                    <div class="text-xs text-cream-200 font-medium">
+                        Mostrando <span id="statute-count" class="font-bold text-gold-400">25</span> de 25 numerales estatutarios
+                    </div>
+                </div>
+
+                <!-- Botones de Categoría -->
+                <div class="flex flex-wrap gap-2" id="statute-filters">
+                    <button type="button" onclick="setStatuteCategory('todas')" data-cat="todas" class="statute-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-gold-500 text-charcoal-900 transition-all cursor-pointer">
+                        Todas (25)
+                    </button>
+                    <button type="button" onclick="setStatuteCategory('programas')" data-cat="programas" class="statute-filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-charcoal-800 text-cream-200 hover:bg-cream-200 hover:text-charcoal-900 border border-terracotta-400/30 transition-all cursor-pointer">
+                        Programas y Atención (Num. 1, 2, 4, 5, 6, 7)
+                    </button>
+                    <button type="button" onclick="setStatuteCategory('emprendimiento')" data-cat="emprendimiento" class="statute-filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-charcoal-800 text-cream-200 hover:bg-cream-200 hover:text-charcoal-900 border border-terracotta-400/30 transition-all cursor-pointer">
+                        Emprendimiento y Gestión (Num. 3, 8, 12, 13, 14, 15)
+                    </button>
+                    <button type="button" onclick="setStatuteCategory('alianzas')" data-cat="alianzas" class="statute-filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-charcoal-800 text-cream-200 hover:bg-cream-200 hover:text-charcoal-900 border border-terracotta-400/30 transition-all cursor-pointer">
+                        Alianzas y Contratación (Num. 9, 10, 11, 16, 17, 18, 19, 24)
+                    </button>
+                    <button type="button" onclick="setStatuteCategory('gobernanza')" data-cat="gobernanza" class="statute-filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-charcoal-800 text-cream-200 hover:bg-cream-200 hover:text-charcoal-900 border border-terracotta-400/30 transition-all cursor-pointer">
+                        Gobernanza y Transparencia (Num. 20, 21, 22, 23, 25)
+                    </button>
+                </div>
+            </div>
+
+            <!-- Contenedor de los 25 Numerales -->
+            <div id="statutes-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4 max-h-[620px] overflow-y-auto pr-1">
+                <!-- Renderizado dinámico mediante JavaScript -->
+            </div>
+
+            <!-- Banner Destacado de Transparencia y Cumplimiento (Art. 6.11 y 6.23) -->
+            <div class="mt-10 bg-cream-50 text-charcoal-900 border-2 border-gold-500 rounded-3xl p-6 sm:p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-xl">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-2xl bg-charcoal-900 text-gold-400 flex items-center justify-center shrink-0 mt-1 border border-gold-500/40">
+                        <i data-lucide="shield-alert" class="w-6 h-6"></i>
+                    </div>
+                    <div class="space-y-1">
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-terracotta-700">Compromiso Ético y Legal · Art. 6.11 y 6.23</span>
+                        <h3 class="font-serif text-xl font-bold text-charcoal-900">Trazabilidad, Ética y Prevención de Riesgos</h3>
+                        <p class="text-xs sm:text-sm text-charcoal-700 leading-relaxed max-w-3xl">
+                            Implementamos políticas estrictas de transparencia, ética, prevención de corrupción, lavado de activos y financiación del terrorismo (LA/FT), protección de datos personales (Habeas Data), seguridad y salud en el trabajo, gestión documental y prevención del acoso, garantizando la trazabilidad y rendición de cuentas de cada recurso recibido.
+                        </p>
+                    </div>
+                </div>
+                <a href="#alianzas" class="px-6 py-3 rounded-full bg-charcoal-900 hover:bg-terracotta-700 text-gold-400 hover:text-cream-50 font-bold text-xs uppercase tracking-wider shrink-0 transition-colors">
+                    Solicitar Informe / Dossier
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. COOPERACIÓN, ALIANZAS Y CONTACTO (ART. 6.9 - 6.12) ==================== -->
+    <section id="alianzas" class="py-20 md:py-24 bg-charcoal-900 border-t border-gold-500/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <!-- Columna Izquierda: Modalidades de Cooperación y Alianzas -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta-400">Art. 6.9 · 6.10 · 6.11 · 6.12</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-cream-50 leading-tight">
+                        Alianzas Institucionales, Cooperación y Participación
+                    </h2>
+                    <p class="text-cream-50/80 text-sm sm:text-base leading-relaxed">
+                        Articulamos esfuerzos con personas naturales, empresas, universidades, ONG, organismos de cooperación internacional y entidades estatales de orden nacional, departamental y municipal.
+                    </p>
+
+                    <div class="space-y-4">
+                        <div class="bg-charcoal-800 p-5 rounded-2xl border border-gold-500/30 shadow-md flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-cream-200 text-charcoal-900 flex items-center justify-center shrink-0 mt-0.5">
+                                <i data-lucide="landmark" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-cream-50 text-sm">Contratación Pública y Convenios (Art. 6.9 y 6.10)</h3>
+                                <p class="text-xs text-cream-200/80 mt-1 leading-relaxed">
+                                    Capacidad estatutaria para celebrar convenios interadministrativos, participar en licitaciones, convocatorias, consorcios, uniones temporales y acuerdos de cooperación.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="bg-charcoal-800 p-5 rounded-2xl border border-gold-500/30 shadow-md flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-terracotta-500 text-charcoal-900 flex items-center justify-center shrink-0 mt-0.5">
+                                <i data-lucide="file-check-2" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-cream-50 text-sm">Subvenciones y Donaciones con Destinación Específica (Art. 6.11)</h3>
+                                <p class="text-xs text-cream-200/80 mt-1 leading-relaxed">
+                                    Administración rigurosa de aportes, legados, patrocinios y cooperación internacional, respetando fielmente la destinación asignada por el aportante.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="bg-charcoal-800 p-5 rounded-2xl border border-gold-500/30 shadow-md flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-gold-500 text-charcoal-900 flex items-center justify-center shrink-0 mt-0.5">
+                                <i data-lucide="store" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-cream-50 text-sm">Ferias, Eventos y Economía Solidaria (Art. 6.12)</h3>
+                                <p class="text-xs text-cream-200/80 mt-1 leading-relaxed">
+                                    Organización de bazares, eventos de recaudo autorizados y comercialización de bienes/servicios cuyos excedentes se reinvierten íntegramente en el objeto social.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Información de contacto institucional -->
+                    <div class="pt-3 space-y-2 text-sm text-cream-200/85 border-t border-gold-500/25">
+                        <div class="flex items-center gap-3">
+                            <i data-lucide="mail" class="w-4 h-4 text-gold-400"></i>
+                            <span>contacto@fundacionmujeresdegloria.org</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i data-lucide="phone" class="w-4 h-4 text-gold-400"></i>
+                            <span>+57 (604) 444-8920 · Línea de Atención</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-gold-400"></i>
+                            <span>Medellín, Antioquia · Cobertura Nacional</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Formulario Interactivo con 3 Pestañas (Palo de Rosa Claro + Negro + Dorado) -->
+                <div class="lg:col-span-7 bg-cream-50 text-charcoal-900 rounded-3xl p-6 sm:p-10 shadow-2xl border-2 border-gold-500/50">
+                    <div class="mb-6">
+                        <span class="text-xs font-bold uppercase tracking-wider text-terracotta-700">Canal Directo de Atención</span>
+                        <h3 class="font-serif text-2xl font-bold text-charcoal-900 mt-1">¿Cómo deseas vincularte hoy?</h3>
+                    </div>
+
+                    <!-- Pestañas -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 p-1.5 bg-cream-200/80 rounded-2xl mb-7" role="tablist">
+                        <button type="button" onclick="switchContactTab('orientacion')" id="tab-orientacion" class="contact-tab py-2.5 px-3 rounded-xl text-xs font-bold transition-all bg-charcoal-900 text-gold-400 shadow-sm cursor-pointer">
+                            Solicitar Orientación / Inscripción
+                        </button>
+                        <button type="button" onclick="switchContactTab('convenios')" id="tab-convenios" class="contact-tab py-2.5 px-3 rounded-xl text-xs font-bold transition-all text-charcoal-900 hover:bg-cream-100 cursor-pointer">
+                            Alianzas y Convenios Institucionales
+                        </button>
+                        <button type="button" onclick="switchContactTab('voluntariado')" id="tab-voluntariado" class="contact-tab py-2.5 px-3 rounded-xl text-xs font-bold transition-all text-charcoal-900 hover:bg-cream-100 cursor-pointer">
+                            Voluntariado / Contacto
+                        </button>
+                    </div>
+
+                    <!-- Formulario -->
+                    <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-5">
+                        <input type="hidden" id="contact-type" value="Solicitar Orientación / Inscripción">
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="c-name" id="label-name" class="block text-xs font-bold text-charcoal-900 mb-1.5">Nombre completo *</label>
+                                <input type="text" id="c-name" required placeholder="Ej. María Camila Salazar" class="w-full px-4 py-3 rounded-xl bg-white border border-terracotta-400/50 text-charcoal-900 text-sm focus:outline-none focus:border-gold-600 transition-colors">
+                            </div>
+                            <div>
+                                <label for="c-email" class="block text-xs font-bold text-charcoal-900 mb-1.5">Correo electrónico *</label>
+                                <input type="email" id="c-email" required placeholder="correo@ejemplo.com" class="w-full px-4 py-3 rounded-xl bg-white border border-terracotta-400/50 text-charcoal-900 text-sm focus:outline-none focus:border-gold-600 transition-colors">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="c-phone" class="block text-xs font-bold text-charcoal-900 mb-1.5">Teléfono / WhatsApp *</label>
+                                <input type="tel" id="c-phone" required placeholder="Ej. +57 300 123 4567" class="w-full px-4 py-3 rounded-xl bg-white border border-terracotta-400/50 text-charcoal-900 text-sm focus:outline-none focus:border-gold-600 transition-colors">
+                            </div>
+                            <div>
+                                <label for="c-specialty" id="dynamic-field-label" class="block text-xs font-bold text-charcoal-900 mb-1.5">Línea de atención o programa</label>
+                                <select id="c-specialty" class="w-full px-4 py-3 rounded-xl bg-white border border-terracotta-400/50 text-charcoal-900 text-sm focus:outline-none focus:border-gold-600 transition-colors">
+                                    <option value="Orientación Jurídica, Psicosocial o Espiritual">Orientación Jurídica, Psicosocial o Espiritual</option>
+                                    <option value="Prevención y Atención de Violencias">Prevención y Atención de Violencias (Art. 6.5)</option>
+                                    <option value="Cursos, Diplomados y Formación">Cursos, Diplomados y Formación (Art. 6.2)</option>
+                                    <option value="Emprendimiento y Economía Solidaria">Emprendimiento y Economía Solidaria (Art. 6.3)</option>
+                                    <option value="Becas, Seguridad Alimentaria y Ayudas">Becas, Seguridad Alimentaria y Ayudas (Art. 6.6)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="c-message" class="block text-xs font-bold text-charcoal-900 mb-1.5">Detalles de tu solicitud o propuesta *</label>
+                            <textarea id="c-message" rows="4" required placeholder="Cuéntanos tu situación, municipio de residencia o propuesta institucional..." class="w-full px-4 py-3 rounded-xl bg-white border border-terracotta-400/50 text-charcoal-900 text-sm focus:outline-none focus:border-gold-600 transition-colors"></textarea>
+                        </div>
+
+                        <!-- Aviso Habeas Data (Art. 6.23) -->
+                        <div class="flex items-start gap-2.5">
+                            <input type="checkbox" id="habeas-data" required class="mt-1 rounded border-terracotta-400 text-charcoal-900 focus:ring-gold-500">
+                            <label for="habeas-data" class="text-[11px] text-charcoal-700 leading-snug">
+                                Autorizo el tratamiento de mis datos personales por parte de <strong>Fundación Mujeres de Gloria</strong> conforme a la Ley 1581 de 2012 y su política estatutaria de protección de datos personales (Art. 6.23).
+                            </label>
+                        </div>
+
+                        <button type="submit" class="w-full py-3.5 px-6 rounded-full bg-charcoal-900 hover:bg-charcoal-800 text-gold-400 font-bold text-sm shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2 cursor-pointer border border-gold-500/40">
+                            <i data-lucide="send" class="w-4 h-4"></i>
+                            <span id="contact-submit-text">Enviar solicitud de orientación</span>
+                        </button>
+                    </form>
+
+                    <!-- Estado de confirmación -->
+                    <div id="contact-success" class="hidden text-center py-8 space-y-4">
+                        <div class="w-16 h-16 rounded-full bg-cream-200 text-terracotta-700 flex items-center justify-center mx-auto border border-gold-500/50">
+                            <i data-lucide="check-circle" class="w-9 h-9"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-charcoal-900">¡Solicitud recibida con éxito!</h3>
+                        <p class="text-sm text-charcoal-700 max-w-md mx-auto">
+                            Hemos registrado tu comunicación bajo nuestros protocolos de confidencialidad y gestión documental. Nuestro equipo te contactará a la brevedad.
+                        </p>
+                        <button type="button" onclick="resetContactForm()" class="px-6 py-2.5 rounded-full bg-charcoal-900 text-gold-400 text-xs font-bold transition-colors cursor-pointer">
+                            Realizar otra consulta
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. FOOTER INSTITUCIONAL ==================== -->
+    <footer class="bg-charcoal-900 text-cream-200 pt-16 pb-10 border-t border-gold-500/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-gold-500/20">
+                <!-- Columna 1: Marca y Resumen Objeto Social -->
+                <div class="lg:col-span-5 space-y-4">
+                    <div class="flex items-center gap-3.5">
+                        <div class="w-14 h-14 rounded-full bg-cream-50 p-1.5 flex items-center justify-center border-2 border-gold-500 shrink-0">
+                            <img src="LOGO FUNDACION_2.jpg" 
+                                 alt="Logo Fundación Mujeres de Gloria" 
+                                 onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                                 class="w-full h-full object-contain mix-blend-multiply">
+                            <svg class="hidden w-full h-full" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="110" cy="110" r="102" stroke="#D4A349" stroke-width="3" stroke-dasharray="145 45 190 45"/>
+                                <path d="M98 135C86 125 82 108 88 94C93 83 103 77 109 67C112 73 116 79 122 83C126 85 128 88 126 91C124 93 125 95 127 97C128 99 126 101 125 102C127 105 128 109 124 111C119 113 112 113 109 118C106 123 106 130 109 136C104 137 100 136 98 135Z" fill="#D4A349"/>
+                                <path d="M106 66C92 64 78 73 72 87C82 81 94 78 104 79C93 83 80 91 71 104C83 96 95 93 104 94C90 100 76 112 73 129C81 116 93 109 102 109C87 118 79 135 86 151C93 163 111 168 128 161C148 153 160 131 156 108C153 126 141 143 122 148C106 153 91 144 92 128" fill="#D4A349"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="font-serif text-xl font-bold text-cream-50 block leading-none">Fundación Mujeres de Gloria</span>
+                            <span class="text-xs italic text-terracotta-400 font-serif block mt-1">“Poder que transforma vidas”</span>
+                        </div>
+                    </div>
+                    <p class="text-xs sm:text-sm text-cream-200/80 leading-relaxed">
+                        <strong>Objeto Social (Art. 5°):</strong> Contribuimos al mejoramiento de la calidad de vida, dignidad, autonomía y bienestar integral de las mujeres—especialmente mujeres cabeza de hogar, en situación de vulnerabilidad y víctimas de violencias—así como de sus familias y entornos comunitarios, sin discriminación alguna.
+                    </p>
+                    <div class="flex items-center gap-3 pt-1">
+                        <a href="#alianzas" aria-label="Instagram" class="w-9 h-9 rounded-full bg-charcoal-800 hover:bg-gold-500 text-gold-400 hover:text-charcoal-900 border border-gold-500/30 flex items-center justify-center transition-colors">
+                            <i data-lucide="instagram" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#alianzas" aria-label="Facebook" class="w-9 h-9 rounded-full bg-charcoal-800 hover:bg-gold-500 text-gold-400 hover:text-charcoal-900 border border-gold-500/30 flex items-center justify-center transition-colors">
+                            <i data-lucide="facebook" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#alianzas" aria-label="LinkedIn" class="w-9 h-9 rounded-full bg-charcoal-800 hover:bg-gold-500 text-gold-400 hover:text-charcoal-900 border border-gold-500/30 flex items-center justify-center transition-colors">
+                            <i data-lucide="linkedin" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Columna 2: Enlaces Rápidos a Estatutos -->
+                <div class="lg:col-span-3 space-y-3">
+                    <h4 class="font-serif text-base font-bold text-gold-400">Marco Estatutario</h4>
+                    <ul class="space-y-2 text-xs sm:text-sm text-cream-200/80">
+                        <li><a href="#inauguracion" class="hover:text-terracotta-400 transition-colors">Inauguración · 16 de Octubre de 2026</a></li>
+                        <li><a href="#objeto-social" class="hover:text-terracotta-400 transition-colors">Artículo 5° · Objeto Social General</a></li>
+                        <li><a href="#objeto-social" class="hover:text-terracotta-400 transition-colors">12 Dimensiones de Empoderamiento</a></li>
+                        <li><a href="#programas" class="hover:text-terracotta-400 transition-colors">6 Líneas de Acción Programática</a></li>
+                        <li><a href="#estatutos" class="hover:text-terracotta-400 transition-colors">Artículo 6° · 25 Facultades Estatutarias</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: Transparencia y Cumplimiento Normativo -->
+                <div class="lg:col-span-4 space-y-3">
+                    <h4 class="font-serif text-base font-bold text-gold-400">Transparencia y Cumplimiento</h4>
+                    <ul class="space-y-2 text-xs text-cream-200/80 leading-relaxed">
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-terracotta-400 shrink-0 mt-0.5"></i>
+                            <span>Sin distribución de excedentes: reinversión íntegra en los fines fundacionales (Art. 6.12 y 6.25).</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-terracotta-400 shrink-0 mt-0.5"></i>
+                            <span>Políticas activas de ética, prevención de corrupción, LA/FT y protección de datos personales (Art. 6.23).</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-terracotta-400 shrink-0 mt-0.5"></i>
+                            <span>Servicios reservados prestados exclusivamente por profesionales e instituciones legalmente habilitadas (Art. 6.4).</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Aviso Normativo Colombiano y Copyright -->
+            <div class="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-cream-200/60">
+                <p>© 2026 Fundación Mujeres de Gloria. Todos los derechos reservados.</p>
+                <p class="text-center md:text-right">
+                    Entidad sujeta a inspección, vigilancia y control conforme a la legislación colombiana vigente.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== 8. MODAL INTERACTIVO DE DONACIÓN (COP) ==================== -->
+    <div id="donate-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm overflow-y-auto">
+        <div class="bg-cream-50 text-charcoal-900 rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border-2 border-gold-500 relative my-8">
+            <button onclick="closeDonateModal()" aria-label="Cerrar ventana" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-cream-200 hover:bg-terracotta-400 text-charcoal-900 flex items-center justify-center transition-colors cursor-pointer">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <!-- Vista Formulario Donación -->
+            <div id="donate-form-view">
+                <div class="flex items-center gap-2 text-terracotta-700 text-xs font-bold uppercase tracking-wider mb-1.5">
+                    <i data-lucide="heart" class="w-4 h-4 fill-current"></i>
+                    <span>Artículo 6.11 · Trazabilidad y Destinación Específica</span>
+                </div>
+                <h3 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal-900 mb-2">Apoya a Mujeres de Gloria</h3>
+                <p class="text-xs sm:text-sm text-charcoal-700 mb-5">
+                    Respetamos fielmente la destinación específica de tu aporte bajo reglas de trazabilidad y rendición de cuentas.
+                </p>
+
+                <!-- Frecuencia: Mensual o Única -->
+                <div class="grid grid-cols-2 gap-2 p-1.5 bg-cream-200 rounded-2xl mb-5">
+                    <button type="button" onclick="setDonationFreq('mensual')" id="freq-mensual" class="py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-charcoal-900 text-gold-400 shadow-sm cursor-pointer">
+                        Aporte Mensual
+                    </button>
+                    <button type="button" onclick="setDonationFreq('unica')" id="freq-unica" class="py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-charcoal-900 hover:bg-cream-100 cursor-pointer">
+                        Donación Única
+                    </button>
+                </div>
+
+                <!-- Selección de Destinación Específica (Art. 6.11) -->
+                <div class="mb-5">
+                    <label for="donation-destination" class="block text-xs font-bold text-charcoal-900 mb-1.5">Destinación específica de tu aporte (Art. 6.11)</label>
+                    <select id="donation-destination" onchange="updateDonationSummary()" class="w-full px-4 py-2.5 rounded-xl bg-white border border-terracotta-400/50 text-xs sm:text-sm font-medium text-charcoal-900 focus:outline-none focus:border-gold-600">
+                        <option value="Seguridad alimentaria y ayudas humanitarias">Seguridad alimentaria y ayudas humanitarias (Art. 6.6 y 6.7)</option>
+                        <option value="Becas y formación para el trabajo">Becas y formación para el trabajo (Art. 6.2 y 6.6)</option>
+                        <option value="Emprendimiento productivo y economía solidaria">Emprendimiento productivo y economía solidaria (Art. 6.3)</option>
+                        <option value="Atención psicosocial, jurídica y espiritual">Atención psicosocial, jurídica y espiritual (Art. 6.4 y 6.5)</option>
+                    </select>
+                </div>
+
+                <!-- Montos en Pesos Colombianos (COP) -->
+                <label class="block text-xs font-bold text-charcoal-900 mb-2">Selecciona un valor en Pesos Colombianos (COP)</label>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-3">
+                    <button type="button" onclick="selectDonationAmount(50000)" class="amount-btn py-2.5 rounded-xl border border-terracotta-400/50 bg-white font-bold text-charcoal-900 text-xs sm:text-sm hover:border-gold-600 transition-all cursor-pointer" data-amount="50000">$50.000</button>
+                    <button type="button" onclick="selectDonationAmount(100000)" class="amount-btn py-2.5 rounded-xl border-2 border-gold-600 bg-cream-200 font-bold text-charcoal-900 text-xs sm:text-sm transition-all cursor-pointer" data-amount="100000">$100.000</button>
+                    <button type="button" onclick="selectDonationAmount(250000)" class="amount-btn py-2.5 rounded-xl border border-terracotta-400/50 bg-white font-bold text-charcoal-900 text-xs sm:text-sm hover:border-gold-600 transition-all cursor-pointer" data-amount="250000">$250.000</button>
+                    <button type="button" onclick="selectDonationAmount(500000)" class="amount-btn py-2.5 rounded-xl border border-terracotta-400/50 bg-white font-bold text-charcoal-900 text-xs sm:text-sm hover:border-gold-600 transition-all cursor-pointer" data-amount="500000">$500.000</button>
+                </div>
+
+                <!-- Input valor libre -->
+                <div class="relative mb-5">
+                    <span class="absolute left-4 top-1/2 -translate-y-1/2 text-charcoal-700 font-bold text-xs">COP $</span>
+                    <input type="number" id="custom-amount-input" value="100000" min="5000" step="5000" oninput="handleCustomAmountInput(this.value)" placeholder="Otro valor en pesos" class="w-full pl-16 pr-16 py-2.5 rounded-xl bg-white border border-terracotta-400/50 text-sm font-bold text-charcoal-900 focus:outline-none focus:border-gold-600">
+                    <button type="button" onclick="focusCustomAmount()" class="absolute right-3 top-1/2 -translate-y-1/2 text-[11px] font-bold text-terracotta-700 hover:underline cursor-pointer">Valor libre</button>
+                </div>
+
+                <!-- Tarjeta de Impacto Dinámico -->
+                <div class="bg-cream-200/80 border border-gold-500/50 rounded-2xl p-4 mb-5 flex items-start gap-3">
+                    <div class="w-9 h-9 rounded-xl bg-charcoal-900 text-gold-400 flex items-center justify-center shrink-0 mt-0.5">
+                        <i data-lucide="sparkles" class="w-4 h-4"></i>
+                    </div>
+                    <div>
+                        <p class="text-[11px] uppercase tracking-wider font-bold text-terracotta-700">Impacto de tu donación</p>
+                        <p id="donation-impact-text" class="text-xs text-charcoal-900 font-medium mt-0.5 leading-snug">
+                            Con $100.000 COP apoyas directamente el programa de Seguridad alimentaria y ayudas humanitarias para mujeres cabeza de hogar y sus familias.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Datos básicos aportante -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5">
+                    <input type="text" id="donor-name" placeholder="Nombre o Razón Social" class="w-full px-4 py-2.5 rounded-xl bg-white border border-terracotta-400/50 text-xs sm:text-sm focus:outline-none focus:border-gold-600">
+                    <input type="email" id="donor-email" placeholder="Correo para certificado" class="w-full px-4 py-2.5 rounded-xl bg-white border border-terracotta-400/50 text-xs sm:text-sm focus:outline-none focus:border-gold-600">
+                </div>
+
+                <button type="button" onclick="submitDonation()" class="w-full py-3.5 px-6 rounded-full bg-charcoal-900 hover:bg-charcoal-800 text-gold-400 font-bold text-xs sm:text-sm shadow-lg transition-all flex items-center justify-center gap-2 cursor-pointer border border-gold-500/40">
+                    <i data-lucide="lock" class="w-4 h-4"></i>
+                    <span id="donate-btn-label">Confirmar aporte mensual de $100.000 COP</span>
+                </button>
+            </div>
+
+            <!-- Vista de Agradecimiento -->
+            <div id="donate-thankyou-view" class="hidden text-center py-6 space-y-5">
+                <div class="w-20 h-20 rounded-full bg-cream-200 text-gold-600 flex items-center justify-center mx-auto border-2 border-gold-500">
+                    <i data-lucide="heart" class="w-10 h-10 fill-current text-terracotta-600"></i>
+                </div>
+                <h3 id="thankyou-title" class="font-serif text-3xl font-bold text-charcoal-900">¡Gracias por honrar nuestra misión!</h3>
+                <p id="thankyou-message" class="text-sm text-charcoal-700 leading-relaxed max-w-md mx-auto">
+                    Tu aporte ha sido registrado con trazabilidad completa.
+                </p>
+                <div class="bg-cream-200/70 rounded-2xl p-4 text-xs text-charcoal-900 border border-gold-500/40">
+                    Conforme al Artículo 6.11 de nuestros estatutos, tu recurso será ejecutado exclusivamente en la destinación seleccionada con rendición de cuentas transparente.
+                </div>
+                <button type="button" onclick="closeDonateModal()" class="px-8 py-3 rounded-full bg-charcoal-900 text-gold-400 text-sm font-bold hover:bg-charcoal-800 transition-colors cursor-pointer">
+                    Volver a Fundación Mujeres de Gloria
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 9. MODAL DETALLE DE LÍNEAS DE ACCIÓN ==================== -->
+    <div id="program-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm overflow-y-auto">
+        <div class="bg-cream-50 text-charcoal-900 rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border-2 border-gold-500 relative my-8">
+            <button onclick="closeProgramModal()" aria-label="Cerrar detalles" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-cream-200 hover:bg-terracotta-400 text-charcoal-900 flex items-center justify-center transition-colors cursor-pointer">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <div id="program-details-view">
+                <span id="pm-badge" class="inline-block px-3.5 py-1 rounded-full bg-cream-200 text-terracotta-700 border border-terracotta-400/50 text-xs font-bold mb-3">Respaldo Estatutario</span>
+                <h3 id="pm-title" class="font-serif text-2xl sm:text-3xl font-bold text-charcoal-900 mb-3">Título de la Línea</h3>
+                <p id="pm-desc" class="text-sm text-charcoal-700 leading-relaxed mb-5">Descripción...</p>
+
+                <div class="bg-white rounded-2xl p-5 border border-terracotta-400/40 space-y-3 mb-6">
+                    <h4 class="font-bold text-xs uppercase tracking-wider text-charcoal-900">Actividades Estatutarias Incluidas:</h4>
+                    <ul id="pm-benefits" class="space-y-2.5 text-xs sm:text-sm text-charcoal-700">
+                        <!-- Lista dinámica -->
+                    </ul>
+                </div>
+
+                <!-- Mini formulario de vinculación -->
+                <form onsubmit="handleProgramSignup(event)" class="space-y-3 pt-3 border-t border-cream-200">
+                    <p class="text-xs font-bold text-charcoal-900">Solicita orientación o vinculación a esta línea:</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <input type="text" id="pm-user-name" required placeholder="Tu nombre completo" class="px-4 py-2.5 rounded-xl bg-white border border-terracotta-400/50 text-sm focus:outline-none focus:border-gold-600">
+                        <input type="tel" id="pm-user-phone" required placeholder="Teléfono / WhatsApp" class="px-4 py-2.5 rounded-xl bg-white border border-terracotta-400/50 text-sm focus:outline-none focus:border-gold-600">
+                    </div>
+                    <button type="submit" class="w-full py-3 rounded-full bg-charcoal-900 hover:bg-charcoal-800 text-gold-400 font-bold text-sm transition-colors cursor-pointer border border-gold-500/40">
+                        Registrar solicitud de atención
+                    </button>
+                </form>
+            </div>
+
+            <!-- Confirmación -->
+            <div id="program-success-view" class="hidden text-center py-6 space-y-4">
+                <div class="w-16 h-16 rounded-full bg-cream-200 text-terracotta-700 flex items-center justify-center mx-auto border border-gold-500/50">
+                    <i data-lucide="check" class="w-8 h-8"></i>
+                </div>
+                <h4 class="font-serif text-2xl font-bold text-charcoal-900">¡Solicitud registrada!</h4>
+                <p class="text-sm text-charcoal-700 max-w-md mx-auto">
+                    El equipo social de <strong>Fundación Mujeres de Gloria</strong> se comunicará contigo pronto para brindarte acompañamiento personalizado.
+                </p>
+                <button onclick="closeProgramModal()" class="px-6 py-2.5 rounded-full bg-charcoal-900 text-gold-400 text-xs font-bold cursor-pointer">
+                    Entendido
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 9B. LIGHTBOX DE FOTOGRAFÍAS DE INAUGURACIÓN ==================== -->
+    <div id="inauguration-lightbox" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-sm overflow-y-auto">
+        <div class="bg-charcoal-800 text-cream-50 rounded-3xl max-w-2xl w-full p-5 sm:p-7 shadow-2xl border-2 border-gold-500 relative my-8">
+            <button type="button" onclick="closeInaugurationLightbox()" aria-label="Cerrar fotografía" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-charcoal-900 hover:bg-terracotta-600 text-gold-400 hover:text-cream-50 border border-gold-500/40 flex items-center justify-center transition-colors cursor-pointer z-10">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <div class="space-y-4">
+                <div class="flex flex-wrap items-center gap-2 pr-10">
+                    <span id="lb-category" class="px-3 py-1 rounded-full bg-cream-200/15 text-terracotta-400 border border-terracotta-400/40 text-xs font-bold">
+                        Categoría
+                    </span>
+                    <span id="lb-date" class="px-3 py-1 rounded-full bg-gold-500/15 text-gold-400 border border-gold-500/40 text-xs font-semibold">
+                        16 de octubre de 2026
+                    </span>
+                </div>
+
+                <div class="rounded-2xl overflow-hidden bg-charcoal-900 border border-gold-500/35 flex items-center justify-center min-h-[280px] max-h-[65vh]">
+                    <img id="lb-img" src="" alt="" onerror="handleLightboxImageError(this)" class="w-full h-full max-h-[65vh] object-contain">
+                    <div id="lb-fallback" class="hidden p-8 text-center space-y-2">
+                        <i data-lucide="image" class="w-10 h-10 text-gold-400 mx-auto"></i>
+                        <p id="lb-fallback-file" class="font-mono text-xs text-gold-400"></p>
+                        <p id="lb-fallback-caption" class="text-sm text-cream-200"></p>
+                    </div>
+                </div>
+
+                <div class="space-y-1">
+                    <h3 id="lb-title" class="font-serif text-xl sm:text-2xl font-bold text-cream-50"></h3>
+                    <p id="lb-caption" class="text-xs sm:text-sm text-cream-200/85 leading-relaxed"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 10. JAVASCRIPT INTERACTIVO ==================== -->
+    <script>
+        // Inicializar iconos Lucide
+        lucide.createIcons();
+
+        // 1. Menú Móvil Responsivo
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // 1B. Galería de Inauguración (13 fotografías proporcionadas)
+        const inaugurationPhotos = [
+            {
+                file: '57.jpeg',
+                cat: 'corte-cinta',
+                catLabel: 'Corte de Cinta',
+                title: 'Corte de cinta inaugural',
+                caption: 'Momento simbólico de apertura oficial con cinta y el respaldo de la comunidad y el banner de Fundación Mujeres de Gloria.',
+                dateLabel: 'Acto Inaugural · 16 de octubre de 2026'
+            },
+            {
+                file: '58.jpeg',
+                cat: 'corte-cinta',
+                catLabel: 'Corte de Cinta',
+                title: 'Apertura oficial con cinta y comunidad',
+                caption: 'Celebración del inicio de actividades en el sector acompañado por vecinas, asistentes y el emblema institucional.',
+                dateLabel: 'Acto Inaugural · 16 de octubre de 2026'
+            },
+            {
+                file: '60.jpeg',
+                cat: 'corte-cinta',
+                catLabel: 'Corte de Cinta',
+                title: 'Palabras y bienvenida en el acto inaugural',
+                caption: 'Saludo y presentación del propósito social de la Fundación ante las familias y asistentes reunidos en la jornada.',
+                dateLabel: 'Acto Inaugural · 16 de octubre de 2026'
+            },
+            {
+                file: '54.jpeg',
+                cat: 'comunidad-equipo',
+                catLabel: 'Comunidad y Equipo',
+                title: 'Acompañamiento comunitario en la entrada',
+                caption: 'Participación cercana de mujeres y vecinos de la comunidad sumándose al lanzamiento de la Fundación.',
+                dateLabel: 'Jornada Inaugural · 16 de octubre de 2026'
+            },
+            {
+                file: '53.jpeg',
+                cat: 'comunidad-equipo',
+                catLabel: 'Comunidad y Equipo',
+                title: 'Participación de asistentes e invitados',
+                caption: 'Asistentes e invitados compartiendo la apertura de este espacio dedicado al empoderamiento y bienestar integral.',
+                dateLabel: 'Jornada Inaugural · 16 de octubre de 2026'
+            },
+            {
+                file: '69.jpeg',
+                cat: 'muestra-decoracion',
+                catLabel: 'Muestra y Decoración',
+                title: 'Espacio interior, emprendimientos y banner institucional',
+                caption: 'Decoración en dorado, negro y palo de rosa con muestra de emprendimientos, camisetas institucionales, artesanías y el banner de Fundación Mujeres de Gloria.',
+                dateLabel: 'Salón Inaugural · 16 de octubre de 2026'
+            },
+            {
+                file: '82.jpeg',
+                cat: 'muestra-decoracion',
+                catLabel: 'Muestra y Decoración',
+                title: 'Exhibición de emprendimientos locales y bienvenida',
+                caption: 'Presentación de productos, camisetas y piezas artesanales en la mesa central junto al arco de globos dorados, negros y palo de rosa.',
+                dateLabel: 'Salón Inaugural · 16 de octubre de 2026'
+            },
+            {
+                file: '88.jpeg',
+                cat: 'comunidad-equipo',
+                catLabel: 'Comunidad y Equipo',
+                title: 'Equipo y aliados frente al banner y mesa de emprendimientos',
+                caption: 'Encuentro del equipo y aliados frente al banner de Fundación Mujeres de Gloria y la exhibición de emprendimientos locales.',
+                dateLabel: '20:14 · 16 de octubre de 2026'
+            },
+            {
+                file: '2.jpeg',
+                cat: 'comunidad-equipo',
+                catLabel: 'Comunidad y Equipo',
+                title: 'Invitados y líderes en la sala de inauguración',
+                caption: 'Invitados y líderes reunidos en la sala decorada para acompañar el nacimiento de Fundación Mujeres de Gloria.',
+                dateLabel: '20:10 · 16 de octubre de 2026'
+            },
+            {
+                file: '5.jpeg',
+                cat: 'comunidad-equipo',
+                catLabel: 'Comunidad y Equipo',
+                title: 'Foto grupal de la jornada inaugural',
+                caption: 'Fotografía grupal de integrantes, familias, vecinos y aliados celebrando la inauguración oficial de la Fundación.',
+                dateLabel: '20:09 · 16 de octubre de 2026'
+            },
+            {
+                file: '93.jpeg',
+                cat: 'comunidad-equipo',
+                catLabel: 'Comunidad y Equipo',
+                title: 'Encuentro fraterno en el salón inaugural',
+                caption: 'Integrantes y asistentes reunidos junto al arco en dorado, negro y palo de rosa, el banner institucional y la muestra de emprendimientos.',
+                dateLabel: '20:13 · 16 de octubre de 2026'
+            },
+            {
+                file: '96.jpeg',
+                cat: 'comunidad-equipo',
+                catLabel: 'Comunidad y Equipo',
+                title: 'Momento de oración, respaldo espiritual y unión',
+                caption: 'Acompañamiento espiritual, oración y cercanía entre los asistentes durante la jornada inaugural de la Fundación.',
+                dateLabel: 'Jornada Inaugural · 16 de octubre de 2026'
+            },
+            {
+                file: '95.jpeg',
+                cat: 'comunidad-equipo',
+                catLabel: 'Comunidad y Equipo',
+                title: 'Intervención con micrófono y notas durante la ceremonia',
+                caption: 'La fundadora comparte un mensaje con micrófono y notas ante las mujeres y asistentes reunidos en el salón principal.',
+                dateLabel: 'Ceremonia Inaugural · 16 de octubre de 2026'
+            }
+        ];
+
+        function handleInaugurationImgError(imgEl, file, title, caption) {
+            imgEl.classList.add('hidden');
+            const fallbackEl = imgEl.nextElementSibling;
+            if (fallbackEl) {
+                fallbackEl.classList.remove('hidden');
+                fallbackEl.classList.add('flex');
+            }
+        }
+
+        function renderInaugurationGallery(filter = 'todas') {
+            const grid = document.getElementById('inauguration-grid');
+            const items = filter === 'todas'
+                ? inaugurationPhotos
+                : inaugurationPhotos.filter(p => p.cat === filter);
+
+            grid.innerHTML = items.map((photo, idx) => {
+                const realIndex = inaugurationPhotos.findIndex(p => p.file === photo.file);
+                return `
+                    <article onclick="openInaugurationLightbox(${realIndex})" class="group bg-charcoal-800 text-cream-50 rounded-2xl overflow-hidden border-2 border-gold-500/45 hover:border-gold-400 shadow-lg hover:shadow-2xl transition-all flex flex-col justify-between cursor-pointer">
+                        <div class="relative aspect-[3/4] bg-charcoal-900 overflow-hidden">
+                            <img src="${photo.file}"
+                                 alt="${photo.title} (${photo.file})"
+                                 onerror="handleInaugurationImgError(this, '${photo.file}')"
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="hidden flex-col items-center justify-center text-center p-4 w-full h-full bg-gradient-to-b from-charcoal-900 via-charcoal-800 to-charcoal-900">
+                                <span class="w-10 h-10 rounded-full bg-gold-500/20 text-gold-400 border border-gold-500/40 flex items-center justify-center mb-2.5 text-xs font-bold">${idx + 1}</span>
+                                <p class="font-mono text-[11px] text-gold-400 font-bold mb-1">${photo.file}</p>
+                                <p class="font-serif text-xs font-bold text-cream-50 mb-1">${photo.title}</p>
+                                <p class="text-[11px] text-cream-200/75 leading-snug">${photo.caption}</p>
+                            </div>
+                            <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-charcoal-900/90 text-gold-400 border border-gold-500/40 text-[10px] font-bold">
+                                ${photo.catLabel}
+                            </span>
+                        </div>
+                        <div class="p-3.5 space-y-1 border-t border-gold-500/20">
+                            <h3 class="font-serif text-sm font-bold text-cream-50 leading-snug group-hover:text-gold-400 transition-colors">${photo.title}</h3>
+                            <p class="text-[11px] text-terracotta-400 font-medium">${photo.dateLabel}</p>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        function setInaugurationFilter(filter) {
+            document.querySelectorAll('.in-filter-btn').forEach(btn => {
+                if (btn.getAttribute('data-in-filter') === filter) {
+                    btn.className = 'in-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-charcoal-900 text-gold-400 border border-gold-500 transition-all cursor-pointer';
+                } else {
+                    btn.className = 'in-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-charcoal-900 hover:bg-cream-200 border border-terracotta-400/50 transition-all cursor-pointer';
+                }
+            });
+            renderInaugurationGallery(filter);
+        }
+
+        function handleLightboxImageError(imgEl) {
+            imgEl.classList.add('hidden');
+            document.getElementById('lb-fallback').classList.remove('hidden');
+        }
+
+        function openInaugurationLightbox(index) {
+            const photo = inaugurationPhotos[index];
+            if (!photo) return;
+
+            document.getElementById('lb-category').innerText = photo.catLabel;
+            document.getElementById('lb-date').innerText = photo.dateLabel;
+            document.getElementById('lb-title').innerText = photo.title;
+            document.getElementById('lb-caption').innerText = photo.caption;
+
+            const lbImg = document.getElementById('lb-img');
+            const lbFallback = document.getElementById('lb-fallback');
+            lbFallback.classList.add('hidden');
+            lbImg.classList.remove('hidden');
+            lbImg.alt = `${photo.title} (${photo.file})`;
+            lbImg.src = photo.file;
+
+            document.getElementById('lb-fallback-file').innerText = `Archivo: ${photo.file}`;
+            document.getElementById('lb-fallback-caption').innerText = photo.caption;
+
+            const modal = document.getElementById('inauguration-lightbox');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeInaugurationLightbox() {
+            const modal = document.getElementById('inauguration-lightbox');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        renderInaugurationGallery('todas');
+
+        // 2. Base de Datos Completa de los 25 Numerales del Artículo 6°
+        const statutesData = [
+            { num: 1, cat: 'programas', catLabel: 'Programas y Atención', text: 'Formular, estructurar, presentar, gestionar, financiar, ejecutar, coordinar, administrar, supervisar, evaluar, hacer seguimiento y auditar programas, planes, proyectos, contratos y convenios sociales, educativos, culturales, ambientales, productivos, comunitarios y de desarrollo humano.' },
+            { num: 2, cat: 'programas', catLabel: 'Programas y Atención', text: 'Diseñar y realizar (proponer - participar) cursos, diplomados, talleres, seminarios, foros, congresos, conferencias, encuentros, campañas, ferias, exposiciones, jornadas de capacitación y procesos de formación para el trabajo, emprendimiento, liderazgo, derechos humanos y ciudadanía, habilidades digitales y fortalecimiento organizacional.' },
+            { num: 3, cat: 'emprendimiento', catLabel: 'Emprendimiento y Gestión', text: 'Promover emprendimientos individuales y colectivos, unidades productivas, redes de comercialización, asociaciones, cooperativas y otras formas lícitas de economía solidaria, sin que la Fundación se convierta por ello en entidad financiera ni ejerza actividades reservadas sin autorización.' },
+            { num: 4, cat: 'programas', catLabel: 'Programas y Atención', text: 'Brindar orientación y acompañamiento espiritual, jurídico, psicosocial, psicológico y social, directamente cuando sea legalmente procedente o mediante profesionales, instituciones habilitadas y redes de atención. Los servicios reservados a profesionales o sujetos a habilitación serán prestados por personas legalmente autorizadas.' },
+            { num: 5, cat: 'programas', catLabel: 'Programas y Atención', text: 'Crear programas de prevención, atención, orientación, remisión y acompañamiento a mujeres y familias víctimas de violencia, explotación, trata de personas, discriminación, desplazamiento, abuso o exclusión, en articulación con las autoridades y entidades competentes.' },
+            { num: 6, cat: 'programas', catLabel: 'Programas y Atención', text: 'Gestionar la consecución de becas, apoyos, subsidios, ayudas humanitarias, alimentos, vestuario, materiales, herramientas, equipos, insumos, transporte y otros beneficios para población destinataria, conforme a los recursos disponibles y reglas transparentes.' },
+            { num: 7, cat: 'programas', catLabel: 'Programas y Atención', text: 'Desarrollar e implementar proyectos de seguridad alimentaria, nutrición, promoción y prevención de la salud y enfermedad, bienestar integral, actividades físicas, recreación, deporte, cultura, arte, confección, artesanías, manualidades, tecnología y cuidado del medio ambiente.' },
+            { num: 8, cat: 'emprendimiento', catLabel: 'Emprendimiento y Gestión', text: 'Promover la empleabilidad, la orientación ocupacional, intermediación permitida (tercerización laboral), formación técnica, prácticas y emprendimiento, inclusión financiera responsable y generación de ingresos, respetando las normas laborales y de intermediación que resulten aplicables.' },
+            { num: 9, cat: 'alianzas', catLabel: 'Alianzas y Contratación', text: 'Celebrar contratos y convenios con la Nación, departamentos, municipios, entidades descentralizadas, empresas industriales y comerciales del Estado, organismos de cooperación nacional e internacional, fundaciones, ONG, universidades, empresas, personas naturales y jurídicas, nacionales o extranjeras.' },
+            { num: 10, cat: 'alianzas', catLabel: 'Alianzas y Contratación', text: 'Presentarse a invitaciones, convocatorias, concursos, procesos de selección, licitaciones y demás mecanismos de contratación; presentar propuestas y presupuestos; suscribir contratos, convenios interadministrativos cuando legalmente procedan, acuerdos de cooperación, alianzas, consorcios, uniones temporales y otros esquemas permitidos, y designar representantes en ellos.' },
+            { num: 11, cat: 'alianzas', catLabel: 'Alianzas y Contratación', text: 'Recibir, administrar y ejecutar recursos provenientes de contratos, convenios, subvenciones, cooperación internacional, donaciones, legados, auxilios, patrocinios, aportes, campañas, eventos y otras fuentes lícitas, respetando la destinación específica impuesta por el aportante y las reglas de trazabilidad y rendición de cuentas.' },
+            { num: 12, cat: 'emprendimiento', catLabel: 'Emprendimiento y Gestión', text: 'Organizar eventos, bazares, rifas y actividades de recaudo cuando estén permitidos y se obtengan previamente las autorizaciones exigibles; producir, adquirir, distribuir y comercializar bienes y servicios relacionados con el objeto, destinando íntegramente los excedentes a los fines de la Fundación.' },
+            { num: 13, cat: 'emprendimiento', catLabel: 'Emprendimiento y Gestión', text: 'Adquirir, recibir, administrar, dar o tomar en arrendamiento, recibir o entregar en comodato, mantener, adecuar, construir, mejorar, gravar y enajenar bienes muebles e inmuebles cuando sea necesario o conveniente para el objeto, con sujeción a las autorizaciones internas establecidas en estos estatutos.' },
+            { num: 14, cat: 'emprendimiento', catLabel: 'Emprendimiento y Gestión', text: 'Crear centros de formación, atención, orientación, emprendimiento, producción, distribución o comercialización; establecer programas y unidades operativas; editar, publicar y divulgar materiales impresos, audiovisuales o digitales; desarrollar plataformas y contenidos tecnológicos.' },
+            { num: 15, cat: 'emprendimiento', catLabel: 'Emprendimiento y Gestión', text: 'Realizar estudios, diagnósticos, investigaciones, caracterizaciones, encuestas y evaluaciones; producir informes, documentos, metodologías y material pedagógico; celebrar convenios de práctica, investigación, voluntariado y transferencia de conocimientos.' },
+            { num: 16, cat: 'alianzas', catLabel: 'Alianzas y Contratación', text: 'Contratar y subcontratar servicios profesionales, técnicos, administrativos, logísticos, de transporte, alimentación, alojamiento, comunicaciones, tecnología, construcción, mantenimiento, auditoría y demás servicios requeridos, conforme a la ley.' },
+            { num: 17, cat: 'alianzas', catLabel: 'Alianzas y Contratación', text: 'Contratar trabajadores, prestadores de servicios, asesores, consultores, voluntarios y proveedores; establecer remuneraciones y condiciones contractuales con cargo al presupuesto, observando la legislación laboral, de seguridad social y contratación aplicable.' },
+            { num: 18, cat: 'alianzas', catLabel: 'Alianzas y Contratación', text: 'Constituir o participar en otras personas jurídicas o vehículos asociativos permitidos por la ley, así como adquirir participaciones o derechos en entidades cuya actividad sea compatible con el objeto fundacional, previa autorización del órgano competente cuando se trate de decisiones estratégicas o compromisos patrimoniales relevantes.' },
+            { num: 19, cat: 'alianzas', catLabel: 'Alianzas y Contratación', text: 'Celebrar actos y contratos civiles, comerciales, laborales, administrativos, financieros y de cooperación que sean lícitos y conexos con el objeto, incluidos mandatos, prestación de servicios, suministro, compraventa, arrendamiento, comodato, seguros, transporte, licencias de uso, propiedad intelectual y acuerdos de confidencialidad.' },
+            { num: 20, cat: 'gobernanza', catLabel: 'Gobernanza y Transparencia', text: 'Gestionar créditos o financiación institucional, celebrar mutuos y otorgar garantías exclusivamente para obligaciones propias de la Fundación y relacionadas con su objeto, cuando ello sea legal y financieramente conveniente. No se garantizarán obligaciones personales de fundadores, administradores, asociados o terceros, salvo autorización expresa de la Asamblea, justificación documentada y compatibilidad con la ley.' },
+            { num: 21, cat: 'gobernanza', catLabel: 'Gobernanza y Transparencia', text: 'Adelantar gestiones ante cámaras de comercio, DIAN, autoridades tributarias, alcaldías, gobernaciones, ministerios, entidades de inspección, vigilancia y control, entidades bancarias, notarías, oficinas de registro, autoridades judiciales y administrativas, y cualquier entidad pública o privada.' },
+            { num: 22, cat: 'gobernanza', catLabel: 'Gobernanza y Transparencia', text: 'Presentar peticiones, reclamaciones, recursos y solicitudes; comparecer en actuaciones administrativas y judiciales; conciliar, transigir, desistir, recibir pagos, otorgar poderes y ejercer las acciones necesarias para proteger los derechos e intereses de la Fundación, dentro de los límites legales.' },
+            { num: 23, cat: 'gobernanza', catLabel: 'Gobernanza y Transparencia', text: 'Implementar políticas de transparencia, ética, prevención de corrupción, lavado de activos y financiación del terrorismo, protección de datos personales, seguridad y salud en el trabajo, archivo, gestión documental, prevención del acoso y demás sistemas exigibles o razonables según la actividad y tamaño de la Fundación.' },
+            { num: 24, cat: 'alianzas', catLabel: 'Alianzas y Contratación', text: 'Promover redes, alianzas y cooperación nacional e internacional para fortalecer los derechos, capacidades y oportunidades de mujeres y familias, sin comprometer la autonomía, el patrimonio ni la independencia institucional.' },
+            { num: 25, cat: 'gobernanza', catLabel: 'Gobernanza y Transparencia', text: 'Realizar cualquier otra actividad lícita, complementaria o conexa que facilite el cumplimiento del objeto social, siempre que no implique distribución de excedentes ni ejercicio de actividades reguladas sin autorización.' }
+        ];
+
+        let activeStatuteCat = 'todas';
+
+        function renderStatutes(list) {
+            const grid = document.getElementById('statutes-grid');
+            const countEl = document.getElementById('statute-count');
+            countEl.innerText = list.length;
+
+            if (list.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full text-center py-10 bg-sage-700/40 rounded-2xl border border-sage-500/30">
+                        <p class="text-sm text-cream-100">No se encontraron numerales con ese criterio de búsqueda.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            grid.innerHTML = list.map(item => `
+                <div class="bg-sage-700/50 hover:bg-sage-700/80 border border-sage-500/30 rounded-2xl p-5 transition-all flex flex-col justify-between gap-3">
+                    <div class="flex items-center justify-between gap-2">
+                        <span class="inline-flex items-center justify-center px-3 py-1 rounded-full bg-gold-500/20 text-gold-400 font-serif font-bold text-xs border border-gold-400/30">
+                            Numeral ${item.num}°
+                        </span>
+                        <span class="text-[11px] text-sage-300 font-medium">${item.catLabel}</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-cream-100/95 leading-relaxed">
+                        ${item.text}
+                    </p>
+                </div>
+            `).join('');
+        }
+
+        function setStatuteCategory(cat) {
+            activeStatuteCat = cat;
+            document.querySelectorAll('.statute-filter-btn').forEach(btn => {
+                if (btn.getAttribute('data-cat') === cat) {
+                    btn.className = 'statute-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-gold-500 text-charcoal-900 transition-all cursor-pointer';
+                } else {
+                    btn.className = 'statute-filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-charcoal-800 text-cream-200 hover:bg-cream-200 hover:text-charcoal-900 border border-terracotta-400/30 transition-all cursor-pointer';
+                }
+            });
+            filterStatutes();
+        }
+
+        function filterStatutes() {
+            const query = document.getElementById('statute-search').value.toLowerCase().trim();
+            const filtered = statutesData.filter(item => {
+                const matchesCat = activeStatuteCat === 'todas' || item.cat === activeStatuteCat;
+                const matchesText = item.text.toLowerCase().includes(query) || `numeral ${item.num}`.includes(query) || `${item.num}`.includes(query);
+                return matchesCat && matchesText;
+            });
+            renderStatutes(filtered);
+        }
+
+        // Renderizar todos los 25 numerales al cargar
+        renderStatutes(statutesData);
+
+        // 3. Pestañas de Contacto / Alianzas / Orientación
+        function switchContactTab(tab) {
+            const tabs = ['orientacion', 'convenios', 'voluntariado'];
+            tabs.forEach(t => {
+                const btn = document.getElementById(`tab-${t}`);
+                if (t === tab) {
+                    btn.classList.add('bg-charcoal-900', 'text-gold-400', 'shadow-sm');
+                    btn.classList.remove('text-charcoal-900', 'hover:bg-cream-100');
+                } else {
+                    btn.classList.remove('bg-charcoal-900', 'text-gold-400', 'shadow-sm');
+                    btn.classList.add('text-charcoal-900', 'hover:bg-cream-100');
+                }
+            });
+
+            const typeInput = document.getElementById('contact-type');
+            const labelName = document.getElementById('label-name');
+            const dynamicLabel = document.getElementById('dynamic-field-label');
+            const dynamicSelect = document.getElementById('c-specialty');
+            const submitText = document.getElementById('contact-submit-text');
+
+            if (tab === 'orientacion') {
+                typeInput.value = 'Solicitar Orientación / Inscripción';
+                labelName.innerText = 'Nombre completo *';
+                dynamicLabel.innerText = 'Línea de atención o programa';
+                dynamicSelect.innerHTML = `
+                    <option value="Orientación Jurídica, Psicosocial o Espiritual">Orientación Jurídica, Psicosocial o Espiritual</option>
+                    <option value="Prevención y Atención de Violencias">Prevención y Atención de Violencias (Art. 6.5)</option>
+                    <option value="Cursos, Diplomados y Formación">Cursos, Diplomados y Formación (Art. 6.2)</option>
+                    <option value="Emprendimiento y Economía Solidaria">Emprendimiento y Economía Solidaria (Art. 6.3)</option>
+                    <option value="Becas, Seguridad Alimentaria y Ayudas">Becas, Seguridad Alimentaria y Ayudas (Art. 6.6)</option>
+                `;
+                submitText.innerText = 'Enviar solicitud de orientación';
+            } else if (tab === 'convenios') {
+                typeInput.value = 'Alianzas y Convenios Institucionales';
+                labelName.innerText = 'Nombre del Representante o Entidad *';
+                dynamicLabel.innerText = 'Modalidad de articulación (Art. 6.9 - 6.11)';
+                dynamicSelect.innerHTML = `
+                    <option value="Convenio Interadministrativo / Entidad Pública">Convenio Interadministrativo / Entidad Pública</option>
+                    <option value="Licitación, Consorcio o Unión Temporal">Licitación, Consorcio o Unión Temporal (Art. 6.10)</option>
+                    <option value="Cooperación Internacional / ONG / Universidad">Cooperación Internacional / ONG / Universidad</option>
+                    <option value="Patrocinio o Donación Empresarial">Patrocinio o Donación Empresarial con Destinación Específica</option>
+                `;
+                submitText.innerText = 'Proponer alianza o convenio';
+            } else {
+                typeInput.value = 'Voluntariado / Contacto';
+                labelName.innerText = 'Nombre completo *';
+                dynamicLabel.innerText = 'Área de participación';
+                dynamicSelect.innerHTML = `
+                    <option value="Voluntariado Profesional (Jurídico/Psicosocial)">Voluntariado Profesional (Jurídico / Psicosocial)</option>
+                    <option value="Facilitación de Talleres y Oficios">Facilitación de Talleres, Arte o Tecnología</option>
+                    <option value="Apoyo en Ferias y Logística Humanitaria">Apoyo en Ferias y Logística Humanitaria</option>
+                    <option value="Consulta General">Otra consulta general</option>
+                `;
+                submitText.innerText = 'Enviar mensaje de vinculación';
+            }
+        }
+
+        function handleContactSubmit(e) {
+            e.preventDefault();
+            document.getElementById('contact-form').classList.add('hidden');
+            document.getElementById('contact-success').classList.remove('hidden');
+        }
+
+        function resetContactForm() {
+            document.getElementById('contact-form').reset();
+            document.getElementById('contact-success').classList.add('hidden');
+            document.getElementById('contact-form').classList.remove('hidden');
+        }
+
+        // 4. Modal Interactivo de Donación en COP
+        let currentFreq = 'mensual';
+        let currentAmount = 100000;
+
+        function formatCOP(val) {
+            return new Intl.NumberFormat('es-CO').format(val);
+        }
+
+        function openDonateModal() {
+            const modal = document.getElementById('donate-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.getElementById('donate-form-view').classList.remove('hidden');
+            document.getElementById('donate-thankyou-view').classList.add('hidden');
+            document.body.style.overflow = 'hidden';
+            updateDonationSummary();
+        }
+
+        function closeDonateModal() {
+            const modal = document.getElementById('donate-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        function setDonationFreq(freq) {
+            currentFreq = freq;
+            const btnMensual = document.getElementById('freq-mensual');
+            const btnUnica = document.getElementById('freq-unica');
+
+            if (freq === 'mensual') {
+                btnMensual.className = 'py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-charcoal-900 text-gold-400 shadow-sm cursor-pointer';
+                btnUnica.className = 'py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-charcoal-900 hover:bg-cream-100 cursor-pointer';
+            } else {
+                btnUnica.className = 'py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-charcoal-900 text-gold-400 shadow-sm cursor-pointer';
+                btnMensual.className = 'py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-charcoal-900 hover:bg-cream-100 cursor-pointer';
+            }
+            updateDonationSummary();
+        }
+
+        function selectDonationAmount(amount) {
+            currentAmount = amount;
+            document.getElementById('custom-amount-input').value = amount;
+            
+            document.querySelectorAll('.amount-btn').forEach(btn => {
+                if (+btn.getAttribute('data-amount') === amount) {
+                    btn.className = 'amount-btn py-2.5 rounded-xl border-2 border-gold-600 bg-cream-200 font-bold text-charcoal-900 text-xs sm:text-sm transition-all cursor-pointer';
+                } else {
+                    btn.className = 'amount-btn py-2.5 rounded-xl border border-terracotta-400/50 bg-white font-bold text-charcoal-900 text-xs sm:text-sm hover:border-gold-600 transition-all cursor-pointer';
+                }
+            });
+            updateDonationSummary();
+        }
+
+        function focusCustomAmount() {
+            document.querySelectorAll('.amount-btn').forEach(btn => {
+                btn.className = 'amount-btn py-2.5 rounded-xl border border-terracotta-400/50 bg-white font-bold text-charcoal-900 text-xs sm:text-sm hover:border-gold-600 transition-all cursor-pointer';
+            });
+            const input = document.getElementById('custom-amount-input');
+            input.focus();
+            input.select();
+        }
+
+        function handleCustomAmountInput(val) {
+            const num = parseInt(val, 10);
+            currentAmount = (!isNaN(num) && num > 0) ? num : 20000;
+            updateDonationSummary();
+        }
+
+        function updateDonationSummary() {
+            const impactText = document.getElementById('donation-impact-text');
+            const btnLabel = document.getElementById('donate-btn-label');
+            const destination = document.getElementById('donation-destination').value;
+            const formatted = formatCOP(currentAmount);
+
+            impactText.innerText = `Con $${formatted} COP apoyas directamente la línea de "${destination}" para mujeres cabeza de hogar, en situación de vulnerabilidad y sus familias.`;
+
+            const freqLabel = currentFreq === 'mensual' ? 'aporte mensual' : 'donación única';
+            btnLabel.innerText = `Confirmar ${freqLabel} de $${formatted} COP`;
+        }
+
+        function submitDonation() {
+            const donorName = document.getElementById('donor-name').value.trim();
+            const destination = document.getElementById('donation-destination').value;
+            const formatted = formatCOP(currentAmount);
+
+            document.getElementById('thankyou-title').innerText = donorName ? `¡Gracias, ${donorName}!` : '¡Gracias por honrar nuestra misión!';
+            document.getElementById('thankyou-message').innerText = 
+                `Tu ${currentFreq === 'mensual' ? 'aporte mensual' : 'donación única'} por $${formatted} COP con destinación específica a "${destination}" ha sido registrada con éxito.`;
+
+            document.getElementById('donate-form-view').classList.add('hidden');
+            document.getElementById('donate-thankyou-view').classList.remove('hidden');
+        }
+
+        // 5. Modal de Detalles de las 6 Líneas de Acción
+        const programsData = {
+            proteccion: {
+                badge: 'Artículo 6° · Numerales 4 y 5',
+                title: '1. Orientación Integral y Protección',
+                desc: 'Brindamos orientación y acompañamiento espiritual, jurídico, psicosocial, psicológico y social, así como programas de prevención, atención, remisión y acompañamiento a mujeres y familias víctimas de violencia, explotación, trata de personas, discriminación, desplazamiento, abuso o exclusión.',
+                benefits: [
+                    'Acompañamiento espiritual, psicosocial y social humanizado.',
+                    'Orientación jurídica y psicológica prestada por profesionales e instituciones legalmente habilitadas.',
+                    'Activación de rutas de protección en articulación con autoridades y entidades competentes.',
+                    'Atención prioritaria a mujeres cabeza de hogar y familias en situación de vulnerabilidad.'
+                ]
+            },
+            formacion: {
+                badge: 'Artículo 6° · Numerales 2 y 14',
+                title: '2. Formación para el Trabajo y Educación',
+                desc: 'Diseñamos y ejecutamos procesos educativos y centros de formación comunitaria para fortalecer las capacidades técnicas, digitales y ciudadanas de las mujeres.',
+                benefits: [
+                    'Cursos, diplomados, talleres, seminarios, foros, congresos y jornadas de capacitación.',
+                    'Formación en habilidades digitales, liderazgo, derechos humanos y ciudadanía.',
+                    'Creación de centros de formación y divulgación de material pedagógico impreso y digital.',
+                    'Fortalecimiento organizacional para lideresas sociales y comunitarias.'
+                ]
+            },
+            emprendimiento: {
+                badge: 'Artículo 6° · Numerales 3, 8 y 12',
+                title: '3. Emprendimiento, Empleabilidad y Economía Solidaria',
+                desc: 'Impulsamos la autonomía económica y la generación de ingresos lícitos mediante unidades productivas, asociatividad y conexión laboral.',
+                benefits: [
+                    'Fomento de emprendimientos individuales y colectivos, asociaciones y cooperativas.',
+                    'Orientación ocupacional, formación técnica, prácticas e intermediación laboral permitida.',
+                    'Inclusión financiera responsable sin ejercer actividades reservadas sin autorización.',
+                    'Ferias, bazares y redes de comercialización cuyos excedentes se destinan 100% al objeto social.'
+                ]
+            },
+            bienestar: {
+                badge: 'Artículo 6° · Numeral 7',
+                title: '4. Salud, Seguridad Alimentaria, Arte y Deporte',
+                desc: 'Desarrollamos proyectos integrales orientados al cuidado del cuerpo, la nutrición familiar, la expresión artística y la sostenibilidad ambiental.',
+                benefits: [
+                    'Proyectos de seguridad alimentaria, nutrición y emprendimiento gastronómico.',
+                    'Jornadas de promoción y prevención de la salud y la enfermedad.',
+                    'Talleres de confección, artesanías, manualidades y expresiones artísticas.',
+                    'Actividades físicas, recreación, deporte y cuidado del medio ambiente.'
+                ]
+            },
+            humanitaria: {
+                badge: 'Artículo 6° · Numeral 6',
+                title: '5. Gestión Humanitaria, Becas y Apoyos',
+                desc: 'Gestionamos recursos y ayudas materiales para aliviar condiciones de pobreza o emergencia, garantizando criterios objetivos y transparencia.',
+                benefits: [
+                    'Consecución y asignación de becas educativas y subsidios de apoyo.',
+                    'Entrega de ayudas humanitarias, alimentos, vestuario y transporte.',
+                    'Dotación de materiales, herramientas, equipos e insumos para unidades productivas.',
+                    'Asignación conforme a disponibilidad de recursos y reglas de trazabilidad.'
+                ]
+            },
+            cooperacion: {
+                badge: 'Artículo 6° · Numerales 1, 9, 10, 15 y 24',
+                title: '6. Proyectos, Investigación y Cooperación Institucional',
+                desc: 'Estructuramos proyectos de alto impacto social y establecemos alianzas estratégicas con el sector público, privado y la cooperación internacional.',
+                benefits: [
+                    'Formulación, ejecución, supervisión y auditoría de planes y proyectos de desarrollo humano.',
+                    'Participación en licitaciones, convocatorias, convenios interadministrativos, consorcios y uniones temporales.',
+                    'Estudios, diagnósticos, caracterizaciones, encuestas y transferencia de conocimientos.',
+                    'Redes y cooperación nacional e internacional manteniendo nuestra independencia institucional.'
+                ]
+            }
+        };
+
+        function openProgramModal(key) {
+            const data = programsData[key];
+            if (!data) return;
+
+            document.getElementById('pm-badge').innerText = data.badge;
+            document.getElementById('pm-title').innerText = data.title;
+            document.getElementById('pm-desc').innerText = data.desc;
+
+            const list = document.getElementById('pm-benefits');
+            list.innerHTML = data.benefits.map(item => `
+                <li class="flex items-start gap-2.5">
+                    <span class="w-5 h-5 rounded-full bg-cream-200 text-terracotta-700 border border-gold-500/40 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                    <span>${item}</span>
+                </li>
+            `).join('');
+
+            document.getElementById('program-details-view').classList.remove('hidden');
+            document.getElementById('program-success-view').classList.add('hidden');
+
+            const modal = document.getElementById('program-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeProgramModal() {
+            const modal = document.getElementById('program-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        function handleProgramSignup(e) {
+            e.preventDefault();
+            document.getElementById('program-details-view').classList.add('hidden');
+            document.getElementById('program-success-view').classList.remove('hidden');
+        }
+
+        // Cerrar modales al hacer clic fuera
+        window.addEventListener('click', (e) => {
+            const donateModal = document.getElementById('donate-modal');
+            const programModal = document.getElementById('program-modal');
+            const lightboxModal = document.getElementById('inauguration-lightbox');
+            if (e.target === donateModal) closeDonateModal();
+            if (e.target === programModal) closeProgramModal();
+            if (e.target === lightboxModal) closeInaugurationLightbox();
+        });
+    </script>
+</body>
+</html>

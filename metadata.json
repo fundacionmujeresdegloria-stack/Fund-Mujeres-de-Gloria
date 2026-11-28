@@ -1,0 +1,6 @@
+{
+  "name": "Fundación Mujeres de Gloria",
+  "description": "Sitio institucional de la Fundación Mujeres de Gloria: dignidad, autonomía y bienestar integral para las mujeres y sus familias en Colombia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
